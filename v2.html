@@ -1,0 +1,1648 @@
+<!doctype html>
+<!--
+  Diseño base: plantilla gratuita de 8B (https://8b.com/templates/linea/), adaptada a velOS by Autix.
+  Source: https://github.com/8bsite/app-landing-page-template
+  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
+  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistemas a medida para tu negocio en Chile | Autix</title>
+<meta name="description" content="Autix diseña y construye sistemas a medida: ventas, agenda, inventario, clientes y cobros, con webs inteligentes. Para cualquier negocio. Agenda tu demo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Autix">
+<meta name="theme-color" content="#123845">
+<meta name="generator" content="8B Templates">
+<link rel="canonical" href="https://autix.pro/">
+<link rel="alternate" hreflang="es-CL" href="https://autix.pro/">
+<link rel="alternate" hreflang="x-default" href="https://autix.pro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Autix">
+<meta property="og:locale" content="es_CL">
+<meta property="og:url" content="https://autix.pro/">
+<meta property="og:title" content="Autix — Sistemas a medida para tu negocio">
+<meta property="og:description" content="Ventas, agenda, inventario, clientes y cobros en un sistema construido a tu medida, con webs inteligentes y automatizaciones. Sin plantillas.">
+<meta property="og:image" content="https://autix.pro/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Autix — sistemas a medida para tu negocio.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Autix — Sistemas a medida para tu negocio">
+<meta name="twitter:description" content="Ventas, agenda, inventario, clientes y cobros en un sistema construido a tu medida.">
+<meta name="twitter:image" content="https://autix.pro/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* latin-ext */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZqljm0U0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #0c1e27;
+  --color-2: #f4fafc;
+  --color-3: #e3f0f4;
+  --color-4: #3dd8f0;
+  --color-5: #4e6b78;
+  --color-6: #123845;
+  --color-7: #bfe3ec;
+  --color-8: #0f2a35;
+  --color-9: #9db8c3;
+  --font-1: "Host Grotesk", "Host Grotesk Fallback", Arial, sans-serif;
+  --radius-1: 3.5rem;
+  --radius-2: 1.75rem;
+  --radius-3: 62.5rem;
+  --radius-4: 1.25rem;
+  --shadow-1: 0 1.5rem 3rem -1.5rem color-mix(in srgb, var(--color-1) 60%, transparent);
+  --shadow-2: 0 0.75rem 1.5rem -0.75rem rgba(0, 0, 0, 0.45);
+  --space-1: clamp(1.125rem, 4.2vw, 3.5rem);
+  --space-2: clamp(5rem, 10vw, 9rem);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+  @font-face { font-family: "Host Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 95.7%; ascent-override: 106.6%; descent-override: 33.4%; line-gap-override: 0%; }
+  @font-face { font-family: "Host Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 103.3%; ascent-override: 98.8%; descent-override: 31%; line-gap-override: 0%; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--color-1); }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-stopped { overflow: clip; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  body { margin: 0; background: var(--color-2); color: var(--color-1); }
+  img, svg { display: block; max-width: 100%; }
+  img { height: auto; }
+  h1, h2, h3, p, ol, ul, figure, blockquote, dl, dd { margin: 0; }
+  ol, ul { padding: 0; list-style: none; }
+  a { color: inherit; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 0.1875rem solid var(--color-1); outline-offset: 0.1875rem; }
+  .on-dark :focus-visible { outline-color: var(--color-2); }
+  ::selection { background: var(--color-4); color: var(--color-1); }
+  .skip-link { position: fixed; z-index: 100; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1rem; border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); translate: 0 -200%; }
+  .skip-link:focus-visible { translate: 0 0; }
+  .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-1); font-size: 1.0625rem; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(3rem, 6.4vw, 6rem); font-weight: 600; line-height: 0.96; letter-spacing: -0.045em; text-transform: none; font-style: normal; }
+.m-text-3 { font-family: var(--font-1); font-size: clamp(2.25rem, 5.4vw, 5rem); font-weight: 600; line-height: 1; letter-spacing: -0.04em; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: clamp(1.125rem, 1.35vw, 1.3125rem); font-weight: 400; line-height: 1.45; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
+.m-text-5 { font-family: var(--font-1); font-size: clamp(1.1875rem, 1.6vw, 1.4375rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; text-transform: none; font-style: normal; }
+.m-text-6 { font-family: var(--font-1); font-size: 0.9375rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.005em; text-transform: none; font-style: normal; }
+.m-text-7 { font-family: var(--font-1); font-size: 0.8125rem; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: color-mix(in srgb, currentColor 78%, transparent); }
+.m-text-8 { font-family: var(--font-1); font-size: 1rem; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: color-mix(in srgb, currentColor 76%, transparent); }
+
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.875rem 1.625rem; border: 0; border-radius: var(--radius-3); background: var(--color-4); color: var(--color-1); font-family: var(--font-1); font-size: 1rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; box-shadow: var(--shadow-2); cursor: pointer; }
+.m-btn-2 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.875rem 1.625rem; border: 0; border-radius: var(--radius-3); background: var(--color-1); color: var(--color-2); font-family: var(--font-1); font-size: 1rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; }
+.m-btn-3 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0.625rem 1.25rem; border: 0; border-radius: var(--radius-3); background: var(--color-4); color: var(--color-1); font-family: var(--font-1); font-size: 0.9375rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; }
+.m-btn__label { display: block; transition: translate 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.m-btn__wave { position: absolute; top: 50%; right: 1rem; display: flex; align-items: center; gap: 0.125rem; height: 0.875rem; translate: 0 -50%; opacity: 0; transition: opacity 0.3s; }
+.m-btn__wave i { width: 0.1875rem; height: 100%; border-radius: 0.125rem; background: currentColor; transform-origin: 50% 50%; scale: 1 0.35; }
+@media (hover: hover) {
+  .m-btn:hover .m-btn__label, .m-btn-2:hover .m-btn__label, .m-btn-3:hover .m-btn__label { translate: -0.5rem 0; }
+  .m-btn:hover .m-btn__wave, .m-btn-2:hover .m-btn__wave, .m-btn-3:hover .m-btn__wave { opacity: 1; }
+  .m-btn:hover .m-btn__wave i, .m-btn-2:hover .m-btn__wave i, .m-btn-3:hover .m-btn__wave i { animation: m-btn-talk 0.7s ease-in-out infinite alternate; }
+  .m-btn:hover .m-btn__wave i:nth-child(2), .m-btn-2:hover .m-btn__wave i:nth-child(2), .m-btn-3:hover .m-btn__wave i:nth-child(2) { animation-delay: -0.35s; }
+  .m-btn:hover .m-btn__wave i:nth-child(3), .m-btn-2:hover .m-btn__wave i:nth-child(3), .m-btn-3:hover .m-btn__wave i:nth-child(3) { animation-delay: -0.6s; }
+}
+@keyframes m-btn-talk { from { scale: 1 0.3; } to { scale: 1 1; } }
+
+.m-link { color: inherit; font-weight: 600; text-decoration: none; background-image: linear-gradient(currentColor, currentColor), linear-gradient(color-mix(in srgb, currentColor 34%, transparent), color-mix(in srgb, currentColor 34%, transparent)); background-repeat: no-repeat; background-position: 0 100%, 0 100%; background-size: 0% 0.125rem, 100% 0.0625rem; padding-bottom: 0.125rem; transition: background-size 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.m-link-2 { color: inherit; font-weight: 500; text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0% 0.125rem; padding-bottom: 0.125rem; transition: background-size 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+@media (hover: hover) {
+  .m-link:hover { background-size: 100% 0.125rem, 100% 0.0625rem; }
+  .m-link-2:hover { background-size: 100% 0.125rem; }
+}
+
+.m-icon-btn { position: relative; display: inline-grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 0.0625rem solid color-mix(in srgb, var(--color-2) 22%, transparent); border-radius: var(--radius-3); background: transparent; color: var(--color-2); cursor: pointer; overflow: hidden; isolation: isolate; }
+.m-icon-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-4); transform-origin: 50% 100%; scale: 1 0; transition: scale 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.m-icon-btn svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+@media (hover: hover) {
+  .m-icon-btn:hover { color: var(--color-1); }
+  .m-icon-btn:hover::before { scale: 1 1; }
+}
+
+.m-caption { display: inline-flex; align-items: center; gap: 0.625rem; max-width: 100%; padding: 0.625rem 1rem 0.625rem 0.8125rem; border-radius: var(--radius-4) var(--radius-4) var(--radius-4) 0.3125rem; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: 0.9375rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.005em; box-shadow: var(--shadow-1); }
+.m-caption-2 { display: inline-flex; align-items: center; gap: 0.625rem; max-width: 100%; padding: 0.625rem 1rem 0.625rem 0.8125rem; border-radius: var(--radius-4) var(--radius-4) 0.3125rem var(--radius-4); background: var(--color-4); color: var(--color-1); font-family: var(--font-1); font-size: 0.9375rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.005em; box-shadow: var(--shadow-1); }
+.m-caption__wave { display: inline-flex; flex: none; align-items: center; gap: 0.125rem; height: 0.875rem; }
+.m-caption__wave i { width: 0.1875rem; height: 45%; border-radius: 0.125rem; background: var(--color-4); }
+.m-caption__wave i:nth-child(2) { height: 100%; }
+.m-caption__wave i:nth-child(3) { height: 65%; }
+.m-caption__wave i:nth-child(4) { height: 85%; }
+.m-caption-2 .m-caption__wave i { background: var(--color-1); }
+.m-caption__text { min-width: 0; }
+
+.m-card { display: grid; gap: 0.875rem; align-content: start; padding: 1.5rem 1.5rem 1.375rem; border-radius: var(--radius-2); background: var(--color-3); color: var(--color-1); }
+.m-field { display: grid; gap: 0.5rem; }
+.m-field__label { font-family: var(--font-1); font-size: 0.9375rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.005em; }
+.m-field__input { width: 100%; min-height: 3.25rem; padding: 0.875rem 1rem; border: 0.0625rem solid color-mix(in srgb, var(--color-1) 55%, transparent); border-radius: 0.875rem; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: 1rem; line-height: 1.4; resize: vertical; }
+.m-field__input:focus-visible { border-color: var(--color-1); }
+.m-field__input:user-invalid { border-color: var(--color-4); outline: 0.0625rem solid var(--color-4); outline-offset: -0.125rem; }
+
+.m-band { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-2); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-2 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-3); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-3 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-6); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-4 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-1); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+  .l-wrap { width: 100%; max-width: 88rem; margin-inline: auto; padding-inline: var(--space-1); }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+  #nav { position: fixed; z-index: 50; top: 0.875rem; left: 0; right: 0; padding-inline: var(--space-1); color: var(--color-2); pointer-events: none; }
+  #nav .nav__bar { display: flex; align-items: center; gap: 1.75rem; max-width: 84rem; margin-inline: auto; padding: 0.4375rem 0.4375rem 0.4375rem 1.25rem; border: 0.0625rem solid color-mix(in srgb, var(--color-2) 12%, transparent); border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 80%, transparent); backdrop-filter: blur(0.875rem) saturate(1.3); pointer-events: auto; }
+  #nav .nav__brand { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; }
+  #nav .nav__mark { width: 2.25rem; height: 1.5rem; fill: none; stroke-width: 3; stroke-linecap: round; }
+  #nav .nav__mark-a { stroke: var(--color-4); }
+  #nav .nav__mark-b { stroke: var(--color-2); }
+  #nav .nav__word { font-size: 1.375rem; }
+  #nav .nav__links { display: flex; gap: 1.75rem; margin-left: auto; }
+  #nav .nav__toggle { display: none; margin-left: auto; }
+  #nav .menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 2.5rem; padding: 6.5rem var(--space-1) 2.5rem; overflow-y: auto; background: var(--color-1); color: var(--color-2); pointer-events: auto; }
+  #nav .menu[hidden] { display: none; }
+  #nav .menu__close { position: absolute; top: 1.3125rem; right: var(--space-1); }
+  #nav .menu__links { display: grid; gap: 1rem; }
+  #nav .menu__links a { font-size: clamp(2rem, 9vw, 3rem); letter-spacing: -0.03em; }
+  @media (max-width: 63.99rem) {
+    #nav .nav__links, #nav .nav__cta { display: none; }
+    #nav .nav__toggle { display: inline-grid; }
+  }
+}
+</style>
+<style data-8b-part="section:tune">
+@layer sections {
+  #tune { position: relative; isolation: isolate; color: var(--color-1); padding-block: clamp(4rem, 8vw, 7rem) var(--space-2); }
+  #tune > :not(.tune__sheet) { position: relative; z-index: 1; }
+  #tune .tune__stage { position: relative; z-index: 2; container-type: inline-size; padding: clamp(1.25rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 3rem) clamp(1.75rem, 4.5vw, 3.75rem); border-radius: var(--radius-2); background: var(--color-1); color: var(--color-2); transform-origin: 50% 50%; }
+  #tune .tune__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; color: color-mix(in srgb, currentColor 72%, transparent); }
+  #tune .tune__meta span:first-child { display: inline-flex; align-items: center; gap: 0.5rem; }
+  #tune .tune__meta i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--color-4); }
+  #tune .tune__sample { margin-top: clamp(2rem, 7vw, 5.5rem); }
+  #tune .tune__line { display: block; width: max-content; white-space: nowrap; font-size: min(13rem, 100cqi / (var(--len) * 0.49)); line-height: 0.98; transform-origin: 0% 100%; }
+  #tune .tune__body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 5rem; margin-top: clamp(3.5rem, 7vw, 6rem); }
+  #tune .tune__head { display: grid; gap: 1.5rem; align-content: start; }
+  #tune .tune__head .m-text-4 { color: var(--color-5); max-width: 26rem; }
+  #tune .tune__settings { border-top: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #tune .tune__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.25rem 2rem; padding-block: 1.125rem; border-bottom: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #tune .tune__row .m-text-8 { grid-column: 1; color: var(--color-5); }
+  #tune .tune__ctl { grid-column: 2; grid-row: 1 / span 2; }
+  #tune .tune__slider { position: relative; width: 8.5rem; height: 0.375rem; border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 14%, transparent); }
+  #tune .tune__fill { position: absolute; inset: 0; border-radius: inherit; background: var(--color-4); transform-origin: 0% 50%; }
+  #tune .tune__thumb { position: absolute; top: 50%; width: 1.25rem; height: 1.25rem; margin: -0.625rem 0 0 -0.625rem; border-radius: 50%; background: var(--color-1); box-shadow: var(--shadow-1); }
+  #tune [data-ctl="size"] .tune__fill { transform: scaleX(0.75); }
+  #tune [data-ctl="size"] .tune__thumb { left: 75%; }
+  #tune [data-ctl="weight"] .tune__fill { transform: scaleX(0.6); }
+  #tune [data-ctl="weight"] .tune__thumb { left: 60%; }
+  #tune .tune__seg { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 0.25rem; border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 10%, transparent); font-size: 0.8125rem; font-weight: 600; }
+  #tune .tune__seg span { position: relative; z-index: 1; padding: 0.375rem 0.875rem; text-align: center; }
+  #tune .tune__seg span:last-child { color: var(--color-2); }
+  #tune .tune__pill { position: absolute; top: 0.25rem; bottom: 0.25rem; left: 50%; width: calc(50% - 0.25rem); border-radius: var(--radius-3); background: var(--color-1); }
+  #tune .tune__toggle { position: relative; width: 2.75rem; height: 1.5rem; border-radius: var(--radius-3); background: var(--color-4); }
+  #tune .tune__toggle::after { content: ""; position: absolute; top: 0.1875rem; right: 0.1875rem; width: 1.125rem; height: 1.125rem; border-radius: 50%; background: var(--color-1); }
+  #tune .tune__tag { padding: 0.375rem 0.75rem; border-radius: var(--radius-3); background: var(--color-2); font-size: 0.8125rem; font-weight: 600; }
+  @media (max-width: 47.99rem) {
+    #tune .tune__body { grid-template-columns: 1fr; }
+    #tune .tune__slider { width: 6rem; }
+    #tune .tune__row { gap: 0.25rem 1.25rem; }
+  }
+}
+</style>
+<style data-autix="hover-copy">
+.touch-only { display: none; }
+@media (hover: none) { .hover-only { display: none; } .touch-only { display: inline; } }
+</style>
+<style data-8b-part="section:voices">
+@layer sections {
+  #voices { position: relative; isolation: isolate; overflow-x: clip; color: var(--color-1); padding-block: var(--space-2); }
+  #voices > :not(.voices__sheet) { position: relative; z-index: 1; }
+  #voices .voices__title { max-width: 16em; text-wrap: balance; }
+  #voices .voices__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 4rem; align-items: start; margin-top: clamp(3rem, 6vw, 5rem); }
+  #voices .voices__expert { display: grid; gap: 1.75rem; }
+  #voices .voices__photo { overflow: hidden; aspect-ratio: 4 / 4.6; border-radius: var(--radius-2); background: var(--color-3); }
+  #voices .voices__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; }
+  #voices .voices__quote { font-size: clamp(1.375rem, 2vw, 1.75rem); line-height: 1.3; }
+  #voices .voices__who { display: flex; align-items: center; gap: 0.75rem; }
+  #voices .voices__who span { color: var(--color-5); font-weight: 400; }
+  #voices .voices__badge { display: grid; flex: none; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--color-4); }
+  #voices .voices__badge svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--color-1); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #voices .voices__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  #voices .voices__col { display: grid; gap: 1rem; align-content: start; }
+  #voices .voices__col + .voices__col { margin-top: 4.5rem; }
+  #voices .voices__stars { display: flex; gap: 0.1875rem; }
+  #voices .voices__stars svg { width: 0.875rem; height: 0.875rem; fill: var(--color-4); }
+  @media (max-width: 63.99rem) {
+    #voices .voices__grid { grid-template-columns: 1fr; }
+    #voices .voices__photo { aspect-ratio: 4 / 3.4; }
+  }
+  @media (max-width: 47.99rem) {
+    #voices .voices__cols { grid-template-columns: 1fr; }
+    #voices .voices__col + .voices__col { margin-top: 0; }
+  }
+}
+</style>
+<style data-8b-part="section:setup">
+@layer sections {
+  #setup { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2); }
+  #setup > :not(.setup__sheet) { position: relative; z-index: 1; }
+  #setup .setup__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: end; }
+  #setup .setup__head .m-text-4 { max-width: 28rem; color: var(--color-5); }
+  #setup .setup__steps { display: grid; gap: 1.25rem; margin-top: clamp(3rem, 6vw, 5rem); }
+  #setup .setup__card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr) minmax(0, 5fr); gap: 1.5rem 3rem; align-items: center; min-height: clamp(19rem, 50vh, 28rem); padding: clamp(1.5rem, 4vw, 3.5rem); border-radius: var(--radius-2); transform-origin: 50% 0%; }
+  #setup .setup__card:nth-child(1) { background: var(--color-2); }
+  #setup .setup__card:nth-child(2) { background: var(--color-4); }
+  #setup .setup__card:nth-child(3) { background: var(--color-1); color: var(--color-2); }
+  #setup .setup__num { font-size: clamp(5rem, 11vw, 9.5rem); line-height: 0.8; }
+  #setup .setup__copy { display: grid; gap: 0.75rem; max-width: 26rem; }
+  #setup .setup__ui { display: grid; gap: 0.625rem; justify-items: start; padding: 1.25rem; border-radius: var(--radius-4); background: color-mix(in srgb, currentColor 7%, transparent); }
+  #setup .setup__check { display: flex; align-items: center; gap: 0.625rem; }
+  #setup .setup__check svg { width: 1.375rem; height: 1.375rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #setup .setup__option { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: 0.75rem 1rem; border-radius: 0.875rem; border: 0.0625rem solid color-mix(in srgb, currentColor 25%, transparent); }
+  #setup .setup__option--on { background: var(--color-1); color: var(--color-2); border-color: var(--color-1); }
+  #setup .setup__ui .m-caption-2 { justify-self: end; }
+  @media (max-width: 63.99rem) {
+    #setup .setup__card { grid-template-columns: auto minmax(0, 1fr); }
+    #setup .setup__ui { grid-column: 1 / -1; }
+  }
+  @media (max-width: 47.99rem) {
+    #setup .setup__head { grid-template-columns: 1fr; }
+    #setup .setup__card { grid-template-columns: 1fr; gap: 1.25rem; min-height: 0; }
+    #setup .setup__num { font-size: 4.5rem; }
+  }
+}
+</style>
+<style data-8b-part="scene-style:setup">
+@layer scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    #setup.is-stacked .setup__card { position: sticky; top: calc(var(--page-nav-h, 5.5rem) + var(--setup-i) * 1.25rem); }
+    @media (max-width: 47.99rem) {
+      #setup.is-stacked .setup__card { top: calc(var(--page-nav-h, 5.25rem) + var(--setup-i) * 0.75rem); }
+    }
+  }
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+  #faq { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2); }
+  #faq > :not(.faq__sheet) { position: relative; z-index: 1; }
+  #faq .faq__inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 4rem; align-items: start; }
+  #faq .faq__head { display: grid; gap: 1.5rem; }
+  #faq .faq__head .m-text-8 { max-width: 22rem; }
+  #faq .faq__list { border-top: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #faq .faq__item { border-bottom: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #faq .faq__item summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: 1.375rem; cursor: pointer; list-style: none; }
+  #faq .faq__item summary::-webkit-details-marker { display: none; }
+  #faq .faq__icon { position: relative; flex: none; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--color-3); }
+  #faq .faq__icon::before, #faq .faq__icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: 0.875rem; height: 0.125rem; margin: -0.0625rem 0 0 -0.4375rem; border-radius: 0.125rem; background: var(--color-1); transition: rotate 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  #faq .faq__icon::after { rotate: 90deg; }
+  #faq .faq__item[open] .faq__icon { background: var(--color-4); }
+  #faq .faq__item[open] .faq__icon::after { rotate: 0deg; }
+  #faq .faq__item p { max-width: 38rem; padding-bottom: 1.5rem; color: var(--color-5); }
+  @media (hover: hover) { #faq .faq__item summary:hover .faq__icon { background: var(--color-4); } }
+  @media (max-width: 47.99rem) { #faq .faq__inner { grid-template-columns: 1fr; } }
+}
+</style>
+<style data-8b-part="section:start">
+@layer sections {
+  #start { position: relative; isolation: isolate; color: var(--color-2); padding-block: clamp(3.5rem, 7vw, 6rem); }
+  #start > :not(.start__sheet) { position: relative; z-index: 1; }
+  #start .start__inner { display: grid; }
+  #start .start__window, #start .start__copy { grid-area: 1 / 1; }
+  #start .start__window { position: relative; overflow: hidden; height: min(86vh, 50rem); min-height: 34rem; background: radial-gradient(58% 70% at 72% 42%, color-mix(in srgb, var(--color-4) 20%, transparent), transparent 72%), linear-gradient(135deg, var(--color-6), var(--color-1) 78%); clip-path: inset(0% 0% 0% 0% round var(--radius-2)); }
+  #start .start__window::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(color-mix(in srgb, var(--color-4) 9%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--color-4) 9%, transparent) 1px, transparent 1px); background-size: 3rem 3rem; mask-image: radial-gradient(70% 80% at 72% 45%, #000, transparent 85%); }
+  #start .plan { position: absolute; top: 4%; bottom: 4%; right: 3%; width: 56%; }
+  #start .plan__lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  #start .plan__lines line { stroke: color-mix(in srgb, var(--color-4) 55%, transparent); stroke-width: 1.5; stroke-dasharray: 5 7; vector-effect: non-scaling-stroke; }
+  #start .plan__ring { position: absolute; left: 50%; top: 50%; border: 1px solid color-mix(in srgb, var(--color-4) 22%, transparent); border-radius: 50%; translate: -50% -50%; }
+  #start .plan__ring--a { width: 46%; aspect-ratio: 1; }
+  #start .plan__ring--b { width: 82%; aspect-ratio: 1; border-style: dashed; }
+  #start .plan__core { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: clamp(4.5rem, 8vw, 6.5rem); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: var(--color-1); box-shadow: 0 0 0 0.5rem color-mix(in srgb, var(--color-4) 16%, transparent), 0 0 0 1px color-mix(in srgb, var(--color-4) 60%, transparent); }
+  #start .plan__core img { width: 62%; height: auto; }
+  #start .plan__node { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); translate: -50% -50%; padding: 0.6rem 1rem; border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 78%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-4) 38%, transparent), 0 14px 30px -18px rgba(0, 0, 0, 0.7); color: var(--color-2); font-size: 0.9375rem; font-weight: 600; line-height: 1; white-space: nowrap; backdrop-filter: blur(6px); }
+  #start .plan__node::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.55rem; border-radius: 50%; background: var(--color-4); }
+  @media (prefers-reduced-motion: no-preference) {
+    #start .plan__lines line { animation: plan-flow 3.2s linear infinite; }
+    @keyframes plan-flow { to { stroke-dashoffset: -24; } }
+  }
+  #start .start__copy { position: relative; z-index: 2; align-self: end; display: grid; gap: 1.5rem; justify-items: start; max-width: 34rem; padding: clamp(1.75rem, 4.5vw, 4rem); }
+  #start .start__copy .m-text-4 { max-width: 26rem; }
+  #start .start__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  @media (max-width: 47.99rem) {
+    #start .start__window { height: min(92vh, 46rem); }
+    #start .plan { top: 3%; bottom: auto; left: 8%; right: 8%; width: auto; height: 44%; }
+    #start .plan__node { padding: 0.5rem 0.75rem; font-size: 0.8125rem; }
+    #start .plan__node::before { margin-right: 0.4rem; }
+    #start .plan__ring--b { width: 70%; }
+    #start .start__window::after { background: linear-gradient(0deg, color-mix(in srgb, var(--color-1) 85%, transparent), color-mix(in srgb, var(--color-1) 30%, transparent) 60%, transparent); }
+  }
+}
+</style>
+<style data-8b-part="scene-style:start">
+@layer scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    #start.is-transcribing .start__word { position: relative; color: color-mix(in srgb, currentColor calc(100% - var(--bar, 0) * 100%), transparent); }
+    #start.is-transcribing .start__word::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 56%; translate: 0 -50%; border-radius: 0.25rem; background: repeating-linear-gradient(90deg, var(--color-4) 0 0.25rem, transparent 0.25rem 0.5rem); opacity: var(--bar, 0); scale: 1 var(--bar, 0); }
+  }
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+  #contact { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2) calc(var(--space-2) + 1rem); }
+  #contact > :not(.contact__sheet) { position: relative; z-index: 1; }
+  #contact .contact__inner { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 3rem 5rem; align-items: start; }
+  #contact .contact__info { display: grid; gap: 1.75rem; }
+  #contact .contact__info > .m-text-4 { max-width: 30rem; color: var(--color-5); }
+  #contact .contact__photo { overflow: hidden; aspect-ratio: 16 / 9; border-radius: var(--radius-2); }
+  #contact .contact__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 40%; }
+  #contact .contact__ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  #contact .contact__ways li { display: grid; gap: 0.375rem; align-content: start; }
+  #contact .contact__ways .m-text-6 { color: var(--color-5); }
+  #contact .contact__form { display: grid; gap: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.75rem); border-radius: var(--radius-2); background: var(--color-2); }
+  #contact .contact__form .m-btn-2 { justify-self: start; }
+  #contact .contact__status:empty { display: none; }
+  @media (max-width: 63.99rem) {
+    #contact .contact__inner { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 47.99rem) {
+    #contact .contact__ways { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+  #footer { position: relative; isolation: isolate; color: var(--color-2); padding-top: var(--space-2); }
+  #footer > :not(.footer__sheet) { position: relative; z-index: 1; }
+  #footer .footer__inner { background: var(--color-1); }
+  #footer .footer__top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; }
+  #footer .footer__pitch { display: grid; gap: 1.5rem; justify-items: start; max-width: 26rem; }
+  #footer .footer__pitch .m-text-4 { color: var(--color-9); }
+  #footer .footer__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  #footer .footer__col { display: grid; gap: 0.875rem; align-content: start; }
+  #footer .footer__col h2 { color: var(--color-9); }
+  #footer .footer__col ul { display: grid; gap: 0.625rem; }
+  #footer .footer__brand { display: flex; align-items: flex-end; gap: clamp(1rem, 3vw, 3rem); margin-top: clamp(4rem, 9vw, 8rem); overflow: clip; }
+  #footer .footer__logo { flex: none; width: clamp(5rem, 17vw, 15rem); height: auto; aspect-ratio: 40 / 28; fill: none; stroke-width: 3.2; stroke-linecap: round; margin-bottom: 0.08em; }
+  #footer .footer__logo-a { stroke: var(--color-4); }
+  #footer .footer__logo-b { stroke: var(--color-2); }
+  #footer .footer__word { font-size: min(28rem, (100vw - 2 * var(--space-1) - clamp(5rem, 17vw, 15rem) - clamp(1rem, 3vw, 3rem)) / (var(--len) * 0.46)); line-height: 0.8; padding-bottom: 0.06em; }
+  #footer .footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; margin-top: clamp(2rem, 4vw, 3rem); padding-block: 1.5rem 2rem; border-top: 0.0625rem solid color-mix(in srgb, var(--color-2) 14%, transparent); }
+  #footer .footer__legal ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+  #footer .footer__note { max-width: 46rem; margin-top: 0; padding-bottom: 2.5rem; }
+  @media (max-width: 47.99rem) {
+    #footer .footer__top { grid-template-columns: 1fr; }
+    #footer .footer__cols { grid-template-columns: 1fr 1fr; }
+  }
+}
+</style>
+<style data-8b-part="velos">
+@layer sections {
+  #hero .hero__title { max-width: 9em; font-size: clamp(2.6rem, 5.3vw, 5rem); }
+  #hero .hero__media img { object-position: 88% 50%; }
+  @media (max-width: 47.99rem) {
+    #hero .hero__title { max-width: none; font-size: clamp(2.2rem, 9.4vw, 2.9rem); }
+    #hero .hero__media img { object-position: 84% 50%; }
+    #hero .hero__media { mask-image: linear-gradient(180deg, transparent 22%, var(--color-1) 56%); }
+  }
+  #nav .nav__logo { width: auto; height: 1.75rem; }
+  #nav .nav__word b, #footer .footer__word b { color: var(--color-4); font-weight: inherit; }
+  #footer img.footer__logo { aspect-ratio: 189 / 108; }
+  #faq .faq__item ul { max-width: 38rem; padding: 0 0 1.5rem 1.25rem; list-style: disc; color: var(--color-5); }
+  #faq .faq__item li + li { margin-top: 0.5rem; }
+  #faq .faq__item strong { color: var(--color-1); font-weight: 600; }
+  #faq .faq__item p + p, #faq .faq__item p + ul { margin-top: -0.5rem; }
+  #voices .voices__stat { font-family: var(--font-1); font-size: clamp(2.25rem, 3.6vw, 3.25rem); font-weight: 600; line-height: 1; letter-spacing: -0.045em; color: var(--color-6); }
+  #voices .voices__src { color: var(--color-5); }
+  #contact .contact__tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  #contact .contact__tags li { padding: 0.5rem 1rem; border-radius: var(--radius-3); background: var(--color-3); }
+  #contact .contact__form .m-text-8 { max-width: 28rem; }
+  #calls .phone__bar span:nth-child(n+2) { color: var(--color-5); }
+  #nav .nav__word { font-size: 1.625rem; letter-spacing: -0.04em; }
+  #nav .nav__brand { padding-block: 0.25rem; }
+  #footer .footer__word { font-size: min(28rem, (100vw - 2 * var(--space-1)) / (var(--len) * 0.46)); }
+  /* tune: arma tu sistema */
+  #tune .tune__mods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-top: clamp(1.5rem, 4vw, 3rem); }
+  #tune .tune__mod { display: grid; gap: 0.75rem; align-content: space-between; min-height: 6.5rem; padding: 1rem; border-radius: var(--radius-4); background: var(--color-4); color: var(--color-1); }
+  #tune .tune__mod svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  #tune .tune__tagline { margin-top: clamp(1.75rem, 4vw, 3rem); font-size: clamp(1.75rem, 3.6cqi, 3.25rem); }
+  #tune .tune__tagline span { color: var(--color-4); }
+  #tune .tune__toggle::after { content: none; }
+  #tune .tune__toggle i { position: absolute; top: 0.1875rem; left: 0.1875rem; width: 1.125rem; height: 1.125rem; border-radius: 50%; background: var(--color-1); transform: translateX(1.25rem); }
+  @media (max-width: 47.99rem) { #tune .tune__mods { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* rooms: paneles por rubro */
+  #rooms .rooms__lines { z-index: 0; }
+  #rooms .rooms__place { z-index: 1; container-type: inline-size; background: var(--color-2); aspect-ratio: auto; min-height: 31rem; }
+  #rooms .rooms__place::after { display: none; }
+  #rooms .rooms__place .rooms__label { background: var(--color-1); color: var(--color-2); }
+  #rooms:not(.is-track) .dash__tag { display: none; }
+  #rooms .rooms__place .rooms__label { max-width: calc(100% - 1.75rem); }
+  #rooms .dash__tag { position: absolute; z-index: 2; top: 0.875rem; right: 0.875rem; padding: 0.25rem 0.625rem; border-radius: var(--radius-3); background: var(--color-3); color: var(--color-5); }
+  #rooms .dash { position: absolute; inset: 0; display: grid; align-content: start; gap: 0.8em; padding: max(4.3em, 3.6rem) 1.1em max(7.2em, 6.6rem); background: var(--color-2); color: var(--color-1); font-size: clamp(0.6rem, 2.7cqi, 0.85rem); line-height: 1.3; }
+  #rooms .dash__kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5em; }
+  #rooms .dash__kpi { display: grid; gap: 0.2em; padding: 0.6em 0.7em; border-radius: 0.7em; background: var(--color-3); }
+  #rooms .dash__kpi span { font-size: 0.78em; color: var(--color-5); }
+  #rooms .dash__kpi b { font-size: 1.4em; line-height: 1.05; letter-spacing: -0.03em; font-weight: 600; }
+  #rooms .dash__block { display: grid; gap: 0.4em; }
+  #rooms .dash__title { font-size: 0.82em; font-weight: 600; color: var(--color-5); }
+  #rooms .dash__chart { display: flex; align-items: flex-end; gap: 0.35em; height: 6.4em; padding: 0.7em 0.7em 0; border-radius: 0.7em; background: var(--color-3); }
+  #rooms .dash__chart i { flex: 1; height: var(--h); border-radius: 0.2em 0.2em 0 0; background: var(--color-6); }
+  #rooms .dash__chart i.hl { background: var(--color-4); }
+  #rooms .dash__list, #rooms .dash__prog { display: grid; }
+  #rooms .dash__list li, #rooms .dash__prog li { display: flex; align-items: center; justify-content: space-between; gap: 0.5em; padding: 0.5em 0; border-top: 0.0625rem solid color-mix(in srgb, var(--color-1) 12%, transparent); }
+  #rooms .dash__prog li { display: grid; grid-template-columns: minmax(0, 1fr) auto; row-gap: 0.35em; }
+  #rooms .dash__prog em { font-style: normal; font-weight: 600; font-size: 0.85em; color: var(--color-5); }
+  #rooms .dash__prog .dash__bar { grid-column: 1 / -1; height: 0.4em; border-radius: 1em; background: linear-gradient(90deg, var(--color-6) var(--w), var(--color-3) var(--w)); }
+  #rooms .dash__chip { flex: none; padding: 0.15em 0.65em; border-radius: 1em; font-size: 0.8em; font-weight: 600; white-space: nowrap; }
+  #rooms .dash__chip--ok { background: color-mix(in srgb, var(--color-4) 38%, var(--color-2)); color: var(--color-1); }
+  #rooms .dash__chip--warn { background: #fde7c8; color: #7a4300; }
+  #rooms .dash__chip--info { background: var(--color-3); color: var(--color-6); }
+  #rooms .rooms__talk { left: 0.75rem; right: 0.75rem; bottom: 0.75rem; }
+  #rooms .dash__plus { display: block; padding: 0.7rem 0.9rem; border-radius: 1rem; background: var(--color-1); color: var(--color-2); font-size: 0.78rem; line-height: 1.35; }
+  #rooms .dash__plus b { display: block; margin-bottom: 0.15rem; color: var(--color-4); font-weight: 600; }
+  @media (max-width: 63.99rem) { #rooms .rooms__place:last-child { aspect-ratio: auto; } }
+  @media (max-width: 47.99rem) { #rooms .rooms__place, #rooms .rooms__place:last-child { aspect-ratio: auto; min-height: 32rem; } }
+  /* asistentes (opcional) */
+  #agentes { position: relative; isolation: isolate; color: var(--color-2); padding-block: var(--space-2); }
+  #agentes > :not(.agentes__sheet) { position: relative; z-index: 1; }
+  #agentes .agentes__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: end; }
+  #agentes .agentes__head .m-text-4 { color: var(--color-9); }
+  #agentes .agentes__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+  #agentes .agentes__card { display: grid; gap: 1rem; align-content: start; padding: clamp(1.25rem, 2.5vw, 2rem); border-radius: var(--radius-2); background: var(--color-8); }
+  #agentes .agentes__label { display: flex; align-items: center; gap: 0.5rem; color: var(--color-9); }
+  #agentes .agentes__label i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--color-4); }
+  #agentes .agentes__chat { display: grid; gap: 0.625rem; }
+  #agentes .agentes__row { display: flex; }
+  #agentes .agentes__row--bot { justify-content: flex-end; }
+  #agentes .agentes__row p { font-size: 0.875rem; }
+  #agentes .agentes__note { color: var(--color-9); }
+  #agentes .agentes__pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+  #agentes .agentes__pills li { padding: 0.5rem 1rem; border-radius: var(--radius-3); background: var(--color-8); color: var(--color-7); }
+  @media (max-width: 63.99rem) { #agentes .agentes__head, #agentes .agentes__grid { grid-template-columns: 1fr; } }
+  /* sistemas reales: carpetas de cristal (port de IconFolder) */
+  #voices { position: relative; isolation: isolate; overflow-x: clip; color: var(--color-2); padding-block: var(--space-2); }
+  #voices > :not(.voices__sheet) { position: relative; z-index: 1; }
+  #voices .voices__sheet { background-image: radial-gradient(circle, rgba(255,255,255,0.045) 0 1px, transparent 1.4px); background-size: 20px 13px; background-position: -6px -1px; }
+  #voices .sist__head { display: grid; gap: 1.5rem; max-width: 62rem; }
+  #voices .sist__head .m-text-4 { max-width: 40rem; color: var(--color-7); }
+  #voices .sist__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 2.5vw, 2.5rem); margin-top: clamp(3rem, 6vw, 5rem); }
+  #voices .sist__item { display: grid; gap: 1.75rem; align-content: start; }
+  #voices .sist__text { display: grid; gap: 0.5rem; justify-items: start; max-width: 26rem; margin-inline: auto; width: 100%; }
+  #voices .sist__kicker { color: var(--color-4); }
+  #voices .sist__text .m-text-8 { color: var(--color-7); }
+  #voices .sist__cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; margin-top: clamp(3rem, 6vw, 5rem); padding-top: clamp(2rem, 4vw, 3rem); border-top: 0.0625rem solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+  .ifd { --spread: 70px; --gap: var(--spread); --rm: 1; --lift: 0px; --ease: cubic-bezier(0.2, 0.8, 0.2, 1); position: relative; isolation: isolate; width: 100%; max-width: 420px; height: 286px; margin-inline: auto; color: #fff; letter-spacing: -0.03em; cursor: pointer; user-select: none; outline: none; -webkit-tap-highlight-color: transparent; transition: transform 0.9s var(--ease), opacity 0.6s ease; }
+  .ifd.is-pre:not(.is-shown) { opacity: 0; transform: translateY(34px) scale(0.92); }
+  .ifd.is-wide { --gap: calc(var(--spread) * 1.15); --rm: 1.2; --lift: 4px; z-index: 2; transform: translateY(-6px) scale(1.02); }
+  .ifd:focus-visible { outline: 0.0625rem solid rgba(255,255,255,0.4); outline-offset: 4px; border-radius: 1.5rem; }
+  .ifd__glow { position: absolute; z-index: -1; left: 8%; right: 8%; top: 2.5rem; height: 200px; border-radius: 999px; opacity: 0.8; filter: blur(18px); background: radial-gradient(closest-side, rgba(255,255,255,0.12), transparent); pointer-events: none; }
+  .ifd__back, .ifd__front { position: absolute; left: 0; right: 0; bottom: 0; }
+  .ifd__back { top: 14px; background: linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.008) 60%); }
+  .ifd__back svg, .ifd__front > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  .ifd__back path { fill: none; stroke: rgba(255,255,255,0.07); stroke-width: 2; }
+  .ifd__front > svg path { fill: none; stroke-width: 2; }
+  .ifd__icons { position: absolute; inset: 0; pointer-events: none; }
+  .ifd__tile { position: absolute; left: 50%; top: 42px; width: 101px; height: 101px; margin-left: -50.5px; border-radius: 26px; backface-visibility: hidden; transform: translate3d(calc(var(--k) * var(--gap)), calc(var(--k) * var(--k) * 9px - var(--lift)), 0) rotate(calc(var(--k) * var(--rs) * var(--rm) * 1deg)); transition: transform 0.9s var(--ease), opacity 0.5s; transition-delay: calc(0.35s + var(--i) * 0.08s); }
+  .ifd.is-wide .ifd__tile { transition-duration: 0.6s; transition-delay: calc(var(--i) * 0.04s); }
+  .ifd.is-pre:not(.is-shown) .ifd__tile { opacity: 0; transform: translate3d(calc(var(--k) * var(--spread) * 0.6), 80px, 0); }
+  .ifd__tile:hover { z-index: 5; }
+  .ifd__in { position: relative; display: grid; place-items: center; width: 100%; height: 100%; border-radius: inherit; pointer-events: auto; box-shadow: 0 18px 40px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.14); transition: transform 0.45s var(--ease), filter 0.3s ease; }
+  .ifd__in > svg { width: 46%; height: 46%; fill: none; stroke: #fff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .ifd__tile:hover .ifd__in { transform: translateY(-26px) rotate(calc(var(--k) * var(--rs) * var(--rm) * -1deg)) scale(1.1); }
+  .ifd__icons:has(.ifd__tile:hover) .ifd__tile:not(:hover) .ifd__in { transform: scale(0.96); filter: saturate(0.75) brightness(0.85); }
+  .ifd__lbl { position: absolute; bottom: 100%; left: 50%; margin-bottom: 0.625rem; padding: 0.25rem 0.625rem; border: 0.0625rem solid rgba(255,255,255,0.08); border-radius: 999px; background: rgba(0,0,0,0.55); backdrop-filter: blur(8px); font-size: 0.75rem; font-weight: 500; line-height: 1rem; white-space: nowrap; opacity: 0; transform: translateX(-50%) translateY(6px); transition: opacity 0.25s ease, transform 0.35s var(--ease); pointer-events: none; }
+  .ifd__tile:hover .ifd__lbl { opacity: 1; transform: translateX(-50%); }
+  .ifd__front { height: 180px; overflow: hidden; backdrop-filter: blur(18px) saturate(1.5); background: linear-gradient(160deg, rgba(255,255,255,0.09), rgba(255,255,255,0.015) 55%), rgba(12,12,12,0.78); transition: transform 0.6s var(--ease); }
+  .ifd.is-wide .ifd__front { transform: translateY(6px); }
+  .ifd__title { margin: 0; padding: 34px 18px 0; font-size: 1.25rem; font-weight: 500; line-height: 26px; }
+  .ifd__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 18px 0; }
+  .ifd__tags span { height: 24px; padding: 2px 10px; border: 0.0625rem solid #282828; border-radius: 999px; background: rgba(36,36,36,0.7); color: #9f9f9f; font-size: 0.75rem; line-height: 20px; white-space: nowrap; backdrop-filter: blur(7px); transition: border-color 0.25s ease, color 0.25s ease; }
+  .ifd__pill { position: absolute; right: 14px; bottom: 14px; display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 6px; border: 0.0625rem solid rgba(255,255,255,0.08); border-radius: 999px; background: rgba(0,0,0,0.55); }
+  .ifd__pill i { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; }
+  .ifd__pill svg { width: 60%; height: 60%; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .ifd:has(.ifd__tile:nth-child(1):hover) .ifd__tags span:nth-child(1), .ifd:has(.ifd__tile:nth-child(2):hover) .ifd__tags span:nth-child(2),
+  .ifd:has(.ifd__tile:nth-child(3):hover) .ifd__tags span:nth-child(3), .ifd:has(.ifd__tile:nth-child(4):hover) .ifd__tags span:nth-child(4) { border-color: rgba(255,255,255,0.4); color: #fff; }
+  @media (prefers-reduced-motion: reduce) { .ifd, .ifd__tile, .ifd__in, .ifd__front, .ifd__lbl { transition: none; } }
+  @media (max-width: 63.99rem) { #voices .sist__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 41.99rem) { #voices .sist__grid { grid-template-columns: 1fr; } }
+  /* hero: sistema interactivo */
+  #hero .hero__media { position: absolute; z-index: 2; top: clamp(6.5rem, 14vh, 8.5rem); bottom: auto; left: 45%; right: auto; width: clamp(34rem, 53vw, 62rem); height: auto; overflow: visible; mask-image: none; container: erpc / inline-size; }
+  #hero .hero__shade { background: radial-gradient(48rem 34rem at 74% 42%, rgba(61,216,240,0.16), transparent 62%), radial-gradient(34rem 26rem at 8% 96%, rgba(61,216,240,0.12), transparent 62%), radial-gradient(circle, rgba(255,255,255,0.05) 0 1px, transparent 1.4px) 0 0 / 22px 22px; }
+  #hero .hero__title { max-width: 7.6em; font-size: clamp(2.6rem, 4.7vw, 4.5rem); }
+  #hero .hero__intro { justify-content: center; gap: clamp(1.75rem, 5vh, 3rem); }
+  #hero .hero__copy { pointer-events: none; }
+  #hero .hero__copy a, #hero .hero__copy .m-btn { pointer-events: auto; }
+  .erp { --e-ink: #0c1e27; --e-mut: #567280; --e-rule: #e2ecf0; --e-acc: #3dd8f0; --e-deep: #123845; position: relative; overflow: hidden; border-radius: 1.4em; background: #fff; color: var(--e-ink); font-family: var(--font-1); font-size: clamp(11px, 1.55cqi, 14px); line-height: 1.3; letter-spacing: -0.01em; box-shadow: 0 0 0 1px rgba(255,255,255,0.14), 0 2.4em 5em rgba(0,0,0,0.45); transform: perspective(2400px) rotateY(-7deg) rotateX(2deg); transform-origin: 0 50%; transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .erp:hover, .erp:focus-within { transform: none; }
+  .erp *, .erp *::before, .erp *::after { box-sizing: border-box; }
+:where(.erp) button { font: inherit; color: inherit; cursor: pointer; }
+  .erp button:focus-visible { outline: 0.2em solid var(--e-acc); outline-offset: 0.15em; }
+  .erp__chrome { display: flex; align-items: center; gap: 1em; height: 3.9em; padding: 0 1.2em; border-bottom: 1px solid var(--e-rule); background: #f6fafb; }
+  .erp__dots { display: flex; gap: 0.45em; flex: none; }
+  .erp__dots i { width: 0.75em; height: 0.75em; border-radius: 50%; }
+  .erp__dots i:nth-child(1) { background: #ff5f57; } .erp__dots i:nth-child(2) { background: #febc2e; } .erp__dots i:nth-child(3) { background: #28c840; }
+  .erp__tabs { display: flex; gap: 0.3em; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .erp__tabs::-webkit-scrollbar { display: none; }
+  .erp__tab { flex: none; border: 0; border-radius: 0.7em; background: transparent; padding: 0.55em 0.95em; color: var(--e-mut); font-size: 0.92em; font-weight: 600; white-space: nowrap; transition: background 0.2s, color 0.2s; }
+  .erp__tab:hover { background: #e7f1f4; color: var(--e-ink); }
+  .erp__tab[aria-selected="true"] { background: var(--e-deep); color: #fff; }
+  .erp__note { flex: none; margin-left: auto; color: #587482; font-size: 0.92em; letter-spacing: 0.08em; text-transform: uppercase; }
+  .erp__app { display: grid; grid-template-columns: 13.5em minmax(0, 1fr); min-height: 35em; }
+  .erp__side { display: flex; flex-direction: column; gap: 2em; padding: 1.7em 1em; border-right: 1px solid var(--e-rule); background: #f4f9fb; }
+  .erp__brand { display: flex; align-items: center; gap: 0.55em; padding: 0 0.4em; font-size: 1.5em; font-weight: 800; letter-spacing: -0.045em; }
+  #hero .erp__brand img { width: auto; max-width: none; height: 1.35em; object-fit: contain; object-position: 50% 50%; }
+  .erp__nav { display: grid; gap: 0.2em; }
+  .erp__nav button { position: relative; display: flex; align-items: center; gap: 0.7em; width: 100%; border: 0; border-radius: 0.75em; background: transparent; padding: 0.85em 0.85em; color: #5c7782; font-size: 0.95em; font-weight: 600; text-align: left; transition: background 0.2s, color 0.2s; }
+  .erp__nav button:hover { background: #e6f1f4; color: var(--e-ink); }
+  .erp__nav button[aria-current] { background: #d9f5fb; color: #0a5a6e; }
+  .erp__nav button[aria-current]::before { content: ""; position: absolute; left: -1em; top: 20%; bottom: 20%; width: 0.25em; border-radius: 0 0.3em 0.3em 0; background: var(--e-acc); }
+  .erp__nav svg { width: 1.3em; height: 1.3em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .erp__foot { margin-top: auto; border-top: 1px solid var(--e-rule); padding-top: 1.1em; color: #587482; font-size: 0.92em; line-height: 1.45; }
+  .erp__foot b { display: block; margin-bottom: 0.3em; color: #3d5a66; font-size: 1.05em; }
+  .erp__main { display: flex; flex-direction: column; gap: 1.3em; min-width: 0; padding: 1.7em 1.9em 1.4em; }
+  .erp__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1em; }
+  .erp__h { margin: 0 0 0.25em; font-size: 2em; font-weight: 700; letter-spacing: -0.045em; line-height: 1.05; }
+  .erp__sub { margin: 0; color: var(--e-mut); font-size: 0.92em; }
+  .erp__status { flex: none; padding: 0.55em 0.95em; border: 1px solid #c4edf6; border-radius: 99px; background: #e3f8fc; color: #0a6176; font-size: 0.92em; font-weight: 700; white-space: nowrap; }
+  .erp__status::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.55em; border-radius: 50%; background: var(--e-acc); }
+  .erp__metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--e-rule); }
+  .erp__metric { min-width: 0; padding: 1.1em 0.8em 1.1em 0; }
+  .erp__metric:not(:first-child) { padding-left: 1.2em; border-left: 1px solid var(--e-rule); }
+  .erp__metric span { display: block; margin-bottom: 0.5em; color: var(--e-mut); font-size: 0.92em; }
+  .erp__metric strong { display: block; font-size: 1.85em; font-weight: 700; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .erp__metric small { display: block; margin-top: 0.5em; color: #587482; font-size: 0.92em; }
+  .erp__metric.is-bump strong { animation: erp-bump 0.7s ease; }
+  @keyframes erp-bump { 0% { color: #0a8fa8; transform: translateY(0.25em); opacity: 0.2; } 100% { color: var(--e-ink); transform: none; opacity: 1; } }
+  .erp__work { display: grid; flex: 1; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1em; min-height: 0; }
+  .erp__pane { display: flex; flex-direction: column; min-height: 0; overflow: hidden; border: 1px solid var(--e-rule); border-radius: 1em; background: #fff; }
+  .erp__panehead { display: flex; align-items: center; justify-content: space-between; gap: 0.6em; padding: 0.95em 1.2em; border-bottom: 1px solid var(--e-rule); }
+  .erp__panehead b { font-size: 0.95em; } .erp__panehead small { color: #587482; font-size: 0.92em; }
+  .erp__ledger { flex: 1; overflow: hidden; }
+  .erp__row { display: grid; grid-template-columns: 3.4em minmax(0, 1fr) auto auto; align-items: center; gap: 0.9em; padding: 0.9em 1.2em; border-top: 1px solid #edf3f5; font-size: 1em; animation: erp-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .erp__row:first-child { border-top: 0; }
+  .erp__row.is-new { background: #effbfd; }
+  .erp__row strong { display: block; margin-bottom: 0.2em; font-size: 1.02em; }
+  .erp__row small { display: block; color: #587482; font-size: 0.92em; }
+  .erp__time { color: #587482; font-size: 0.92em; font-variant-numeric: tabular-nums; }
+  .erp__delta { color: #0b6a7e; font-weight: 700; white-space: nowrap; }
+  .erp__chip { display: inline-flex; padding: 0.4em 0.65em; border-radius: 0.55em; background: #e3f8fc; color: #0a6176; font-size: 0.92em; font-weight: 700; white-space: nowrap; }
+  @keyframes erp-in { from { opacity: 0; transform: translateY(0.6em); } }
+  .erp__empty { padding: 3.5em 1.2em; color: #587482; font-size: 0.9em; text-align: center; }
+  .erp__detail { background: linear-gradient(160deg, #fbfeff, #edf8fb); }
+  .erp__dbody { display: flex; flex: 1; flex-direction: column; gap: 0.8em; min-height: 0; padding: 1.2em; }
+  .erp__mark { display: grid; place-items: center; width: 2.7em; height: 2.7em; border-radius: 0.85em; background: #d6f4fa; }
+  .erp__mark svg { width: 1.4em; height: 1.4em; fill: none; stroke: #0a6176; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .erp__dt { margin: 0; font-size: 1.45em; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1; }
+  .erp__dd { margin: 0; color: var(--e-mut); font-size: 0.92em; }
+  .erp__line { display: flex; justify-content: space-between; gap: 1em; padding: 0.7em 0; border-top: 1px solid #dce9ee; font-size: 0.92em; }
+  .erp__line span { color: #587482; } .erp__line b { color: #2b4752; text-align: right; }
+  .erp__spark { display: flex; align-items: flex-end; gap: 0.3em; height: 3.6em; margin-top: auto; }
+  .erp__spark i { flex: 1; height: var(--h); border-radius: 0.2em 0.2em 0 0; background: #bde8f1; transition: height 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .erp__spark i:last-child { background: var(--e-acc); }
+  .erp__foot2 { display: flex; align-items: center; justify-content: space-between; gap: 1em; padding-top: 1.1em; border-top: 1px solid var(--e-rule); }
+  .erp__foot2 p { max-width: 30em; margin: 0; color: var(--e-mut); font-size: 0.92em; }
+  .erp__actions { display: flex; flex: none; gap: 0.6em; }
+  .erp__btn { border: 1px solid #cde0e7; border-radius: 0.75em; background: #fff; padding: 0.8em 1.05em; font-size: 0.92em; font-weight: 700; transition: box-shadow 0.2s, transform 0.2s; }
+  .erp__btn:hover { box-shadow: 0 0.5em 1.2em rgba(18,56,69,0.14); transform: translateY(-1px); }
+  .erp__btn--primary { border-color: var(--e-deep); background: var(--e-deep); color: #fff; }
+  .erp__btn:disabled { opacity: 0.55; cursor: wait; box-shadow: none; transform: none; }
+  .erp__toast { position: absolute; z-index: 5; top: 4.7em; right: 1.3em; display: grid; gap: 0.2em; max-width: 19em; padding: 0.95em 1.2em; border-radius: 1em; background: #0c1e27; color: #fff; box-shadow: 0 1.2em 3em rgba(0,0,0,0.38); opacity: 0; transform: translateY(-0.8em) scale(0.97); pointer-events: none; transition: opacity 0.3s, transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .erp__toast.is-on { opacity: 1; transform: none; }
+  .erp__toast b { color: var(--e-acc); font-size: 0.92em; letter-spacing: 0.06em; text-transform: uppercase; }
+  .erp__toast span { font-size: 0.92em; }
+  @media (prefers-reduced-motion: reduce) { .erp, .erp__row, .erp__metric.is-bump strong, .erp__toast, .erp__spark i { transition: none; animation: none; } .erp { transform: none; } }
+  @container erpc (max-width: 46rem) {
+    .erp { font-size: clamp(12px, 3.2cqi, 13px); transform: none; }
+    .erp__app { display: block; min-height: 0; }
+    .erp__side { flex-direction: row; align-items: center; gap: 0.8em; padding: 0.8em 1em; border-right: 0; border-bottom: 1px solid var(--e-rule); }
+    .erp__brand { font-size: 1.2em; }
+    .erp__nav { display: flex; gap: 0.2em; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+    .erp__nav button { width: auto; flex: none; white-space: nowrap; padding: 0.6em 0.8em; }
+    .erp__nav button[aria-current]::before, .erp__foot, .erp__note, .erp__dots { display: none; }
+    .erp__main { padding: 1.1em 1.1em 1em; gap: 0.9em; }
+    .erp__h { font-size: 1.6em; }
+    .erp__status { display: none; }
+    .erp__metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .erp__metric:nth-child(3) { padding-left: 0; border-left: 0; }
+    .erp__metric:nth-child(n+3) { border-top: 1px solid var(--e-rule); }
+    .erp__metric strong { font-size: 1.5em; }
+    .erp__work { grid-template-columns: 1fr; }
+    .erp__detail { display: none; }
+    .erp__row { grid-template-columns: minmax(0, 1fr) auto; }
+    .erp__time, .erp__delta { display: none; }
+    .erp__foot2 { flex-direction: column; align-items: stretch; }
+    .erp__actions { justify-content: stretch; } .erp__btn { flex: 1; }
+    .erp__toast { top: 3.4em; right: 0.8em; }
+  }
+  @media (max-width: 47.99rem) {
+    #calls .phone__msg .m-caption, #calls .phone__msg .m-caption-2 { font-size: 0.95em; }
+    #calls .phone__cue { font-size: 0.85em; }
+  }
+  @media (max-width: 63.99rem) {
+    .erp { transform: none; }
+    #hero .hero__media { position: relative; top: auto; left: auto; right: auto; bottom: auto; width: auto; max-width: 46rem; order: 3; margin: 0 var(--space-1) 3rem; mask-image: none; }
+    #hero .hero__title { max-width: none; font-size: clamp(2.3rem, 7vw, 4rem); }
+    #hero .hero__copy { pointer-events: auto; flex: none; padding-bottom: 2rem; }
+    #hero .hero__intro { justify-content: flex-start; }
+  }
+  /* pie de página sobrio */
+  #footer { padding-top: clamp(3.5rem, 6vw, 5rem); }
+  #footer .footer__top { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 2.5rem 4rem; }
+  #footer .footer__pitch { gap: 0.875rem; }
+  #footer .footer__mark { font-family: var(--font-1); font-size: 1.75rem; font-weight: 600; letter-spacing: -0.045em; line-height: 1; text-decoration: none; }
+  #footer .footer__mark img { width: auto; height: 1.875rem; }
+  #footer .footer__pitch h2 { max-width: 18rem; color: var(--color-9); }
+  #footer .footer__col h2 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+  #footer .footer__col a { color: color-mix(in srgb, var(--color-2) 84%, transparent); font-size: 0.9375rem; font-weight: 400; }
+  #footer .footer__legal { margin-top: clamp(2.5rem, 5vw, 4rem); padding-block: 1.25rem; }
+  #footer .footer__legal p, #footer .footer__legal a { color: var(--color-9); }
+  #footer .footer__note { color: var(--color-9); padding-bottom: 2.25rem; }
+  @media (max-width: 47.99rem) { #footer .footer__top { grid-template-columns: 1fr; } }
+  /* caso: recorrido en video */
+  #caso .caso__cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: clamp(1.75rem, 3vw, 2.5rem); border-top: 0.0625rem solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+  #caso .caso__cta .m-text-4 { max-width: 34rem; color: var(--color-7); }
+  .flow { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 4rem; align-items: start; margin-top: clamp(2.5rem, 5vw, 4rem); }
+  .flow__steps { display: grid; gap: 0.375rem; }
+  .flow__step { position: relative; display: grid; gap: 0.375rem; width: 100%; overflow: hidden; padding: 1.125rem 1.25rem; border: 0; border-radius: var(--radius-4); background: transparent; color: inherit; text-align: left; cursor: pointer; opacity: 0.62; transition: background 0.3s ease, opacity 0.3s ease; }
+  .flow__step:hover { opacity: 0.9; }
+  .flow__step.is-active { background: color-mix(in srgb, var(--color-2) 9%, transparent); opacity: 1; }
+  .flow__step:focus-visible { outline: 0.1875rem solid var(--color-4); outline-offset: -0.1875rem; }
+  .flow__num { color: var(--color-4); }
+  .flow__more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .flow__more > span { display: grid; gap: 0.625rem; min-height: 0; overflow: hidden; }
+  .flow__step.is-active .flow__more { grid-template-rows: 1fr; }
+  .flow__more .m-text-8 { color: var(--color-7); }
+  .flow__more em { font-style: normal; color: var(--color-2); }
+  .flow__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 0.1875rem; background: var(--color-4); transform: scaleX(0); transform-origin: 0 50%; }
+  .flow__stage { position: sticky; top: 6rem; display: grid; place-items: center; aspect-ratio: 16 / 9; overflow: hidden; border: 0.0625rem solid rgba(255,255,255,0.1); border-radius: var(--radius-2); background: radial-gradient(60% 80% at 50% 40%, rgba(61,216,240,0.16), transparent 70%), var(--color-8); }
+  .flow__device { position: relative; overflow: hidden; background: #fff; transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), height 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), border-radius 0.5s; }
+  .flow__stage[data-mode="portrait"] .flow__device { height: 92%; aspect-ratio: 1 / 2; border: 0.4rem solid #050d11; border-radius: 1.9rem; box-shadow: 0 1.5rem 3rem rgba(0,0,0,0.45); }
+  .flow__stage[data-mode="wide"] .flow__device { width: 100%; height: 100%; border-radius: 0; }
+  .flow__device video { display: block; width: 100%; height: 100%; object-fit: cover; background: #fff; }
+  .flow__toggle { position: absolute; right: 0.875rem; bottom: 0.875rem; padding: 0.4rem 0.85rem; border: 0.0625rem solid rgba(255,255,255,0.18); border-radius: var(--radius-3); background: rgba(5,13,17,0.7); color: #fff; backdrop-filter: blur(8px); cursor: pointer; }
+  .flow__toggle:focus-visible { outline: 0.1875rem solid var(--color-4); outline-offset: 0.125rem; }
+  @media (max-width: 63.99rem) { .flow { grid-template-columns: 1fr; } .flow__stage { position: relative; top: auto; order: -1; } }
+  @media (max-width: 63.99rem) { .flow__stage { aspect-ratio: 4 / 3.2; } .flow__stage[data-mode="wide"] .flow__device { height: auto; aspect-ratio: 16 / 9; } }
+  /* preguntas: tarjeta con pestañas */
+  #faq .faq__inner { align-items: start; }
+  @media (min-width: 48rem) { #faq .faq__head { position: sticky; top: 7rem; } }
+  .faqc { --ink: var(--color-1); width: 100%; max-width: 44rem; margin-left: auto; display: flex; flex-direction: column; padding: clamp(1rem, 2.4vw, 1.5rem); border-radius: 1.75rem; background: #fff; color: var(--ink); box-shadow: 0 0 0 1px rgba(12,30,39,0.06), 0 2px 4px rgba(12,30,39,0.08); }
+  .faqc__tabs { --n: 3; --i: 0; position: relative; display: flex; height: 2.625rem; padding: 0.25rem; border-radius: 999px; background: var(--color-3); }
+  .faqc__pill { position: absolute; top: 0.25rem; bottom: 0.25rem; left: 0.25rem; width: calc((100% - 0.5rem) / var(--n)); border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(12,30,39,0.14); transform: translateX(calc(var(--i) * 100%)); transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .faqc__tab { position: relative; z-index: 1; flex: 1; border: 0; border-radius: 999px; background: transparent; color: color-mix(in srgb, var(--ink) 62%, transparent); font: inherit; font-size: 0.9375rem; font-weight: 600; cursor: pointer; transition: color 0.2s ease; }
+  .faqc__tab:hover { color: color-mix(in srgb, var(--ink) 82%, transparent); }
+  .faqc__tab[aria-selected="true"] { color: var(--ink); }
+  .faqc__tab:focus-visible, .faqc__q:focus-visible, .faqc__cta:focus-visible { outline: 0.1875rem solid var(--color-6); outline-offset: 0.125rem; }
+  .faqc__panels { margin-top: 0.5rem; overflow: hidden; border: 0.0625rem solid color-mix(in srgb, var(--ink) 12%, transparent); border-radius: 1.125rem; }
+  .faqc__panel.is-active { animation: faqc-in 0.25s ease-out; }
+  @keyframes faqc-in { from { opacity: 0; transform: translateY(6px); } }
+  .faqc__item { transition: background 0.3s ease; }
+  .faqc__item + .faqc__item { border-top: 0.0625rem solid color-mix(in srgb, var(--ink) 12%, transparent); }
+  .faqc__item.is-open { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+  .faqc__q { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; width: 100%; min-height: 3.5rem; padding: 1rem; border: 0; background: transparent; color: inherit; font: inherit; font-size: 1rem; font-weight: 600; line-height: 1.35; text-align: left; cursor: pointer; }
+  .faqc__q svg { flex: none; width: 1.125rem; height: 1.125rem; margin-top: 0.125rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s ease; }
+  .faqc__item.is-open .faqc__q svg { transform: rotate(180deg); }
+  .faqc__a > div { padding: 0 1rem 0.5rem; }
+  .faqc__a p { max-width: 38rem; padding-bottom: 0.75rem; color: var(--color-5); }
+  .faqc__a ul { max-width: 38rem; padding: 0 0 0.75rem 1.25rem; list-style: disc; color: var(--color-5); }
+  .faqc__a li + li { margin-top: 0.4rem; }
+  .faqc__a strong { color: var(--ink); font-weight: 600; }
+  .faqc--js .faqc__a { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease; }
+  .faqc--js .faqc__a > div { min-height: 0; overflow: hidden; }
+  .faqc--js .faqc__item.is-open .faqc__a { grid-template-rows: 1fr; opacity: 1; }
+  .faqc__cta { display: flex; align-items: center; justify-content: center; flex: none; height: 2.75rem; margin-top: 1.5rem; border: 0.0625rem solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 999px; background: #fff; color: var(--ink); font-size: 0.9375rem; font-weight: 600; text-decoration: none; transition: background 0.2s ease, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .faqc__cta:hover { background: var(--color-3); transform: scale(1.012); }
+  .faqc__cta:active { transform: scale(0.98); }
+  @media (prefers-reduced-motion: reduce) { .faqc__pill, .faqc__a, .faqc__q svg, .faqc__cta { transition: none; } .faqc__panel.is-active { animation: none; } }
+  @media (max-width: 47.99rem) { .faqc { max-width: none; margin-left: 0; } }
+  /* listen: fallas de hoy vs sistema */
+  #listen .lst { position: absolute; inset: 4.25rem 1.75rem 1.5rem; display: grid; grid-template-rows: repeat(5, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+  #listen .lst__item { display: flex; align-items: center; gap: 0.875rem; font-size: clamp(0.9rem, 1.15vw, 1.1rem); line-height: 1.3; }
+  #listen .lst__mark { flex: none; display: grid; place-items: center; width: 1.625rem; height: 1.625rem; border-radius: 50%; font-size: 0.95rem; line-height: 1; }
+  #listen .lst--pain .lst__mark { background: rgba(255, 139, 122, 0.18); color: #ff9b8a; }
+  #listen .lst--pain .lst__txt { text-decoration: line-through; text-decoration-color: rgb(255 255 255 / calc(var(--done, 0) * 0.7)); }
+  #listen .lst--fix .lst__mark { background: color-mix(in srgb, var(--color-1) 14%, transparent); color: var(--color-1); font-weight: 700; }
+  @media (max-width: 47.99rem) {
+    #listen .listen__panels { height: auto; }
+    #listen .listen__panel--voice { grid-row: 1; border-radius: var(--radius-2) var(--radius-2) 0 0; }
+    #listen .listen__panel--read { grid-row: 2; border-radius: 0 0 var(--radius-2) var(--radius-2); }
+    #listen .listen__panel { padding: 1.25rem; }
+    #listen .listen__label { position: static; margin-bottom: 1rem; }
+    #listen .lst { position: static; display: grid; grid-template-rows: none; gap: 0.875rem; }
+    #listen .lst__item { font-size: 0.9375rem; }
+  }
+  /* agentes: conversación en vivo */
+  #agentes .agentes__chat { transition: opacity 0.5s ease; }
+  #agentes .agentes__chat.is-fading { opacity: 0; }
+  #agentes .agentes__chat.is-live .agentes__row { opacity: 0; transform: translateY(0.75rem) scale(0.97); transition: opacity 0.35s ease, transform 0.35s ease; }
+  #agentes .agentes__chat.is-live .agentes__row.is-in { opacity: 1; transform: none; }
+  #agentes .agentes__row.is-typing p { position: relative; }
+  #agentes .agentes__row.is-typing p > * { visibility: hidden; }
+  #agentes .agentes__row.is-typing p::after { content: "•••"; position: absolute; inset: 0; display: grid; place-items: center; letter-spacing: 0.2em; animation: agt-blink 1s ease-in-out infinite; }
+  @keyframes agt-blink { 50% { opacity: 0.3; } }
+  /* módulos */
+  #modulos { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2); }
+  #modulos > :not(.modulos__sheet) { position: relative; z-index: 1; }
+  #modulos .modulos__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: end; }
+  #modulos .modulos__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+  #modulos .modulos__tile { display: grid; gap: 0.5rem; align-content: start; min-height: 8.5rem; padding: 1.25rem; border-radius: var(--radius-4); background: var(--color-2); }
+  #modulos .modulos__tile svg { width: 1.625rem; height: 1.625rem; fill: none; stroke: var(--color-6); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  #modulos .modulos__tile p:last-child { color: var(--color-5); }
+  #modulos .modulos__note { margin-top: 1.25rem; color: var(--color-5); }
+  @media (max-width: 63.99rem) { #modulos .modulos__head { grid-template-columns: 1fr; } #modulos .modulos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* caso en video */
+  #caso { position: relative; isolation: isolate; color: var(--color-2); padding-block: var(--space-2); }
+  #caso > :not(.caso__sheet) { position: relative; z-index: 1; }
+  #caso .caso__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: end; }
+  #caso .caso__copy { display: grid; gap: 1.5rem; justify-items: start; }
+  #caso .caso__frame { position: relative; margin-top: clamp(2.5rem, 5vw, 4rem); aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-2); background: var(--color-8); }
+  #caso .caso__frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #caso .caso__ph { position: absolute; inset: 0; display: grid; place-content: center; gap: 0.5rem; padding: 1.5rem; text-align: center; color: var(--color-7); pointer-events: none; }
+  #caso .caso__ph svg { width: 3.5rem; height: 3.5rem; margin-inline: auto; fill: none; stroke: var(--color-4); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  #caso .caso__frame.has-video .caso__ph { display: none; }
+  @media (max-width: 63.99rem) { #caso .caso__head { grid-template-columns: 1fr; } }
+}
+</style>
+<style data-autix="v2">
+@layer sections {
+  #portada { position: relative; isolation: isolate; background: var(--color-6); color: var(--color-2); padding-block: clamp(7rem, 14vh, 9.5rem) clamp(3rem, 7vw, 6rem); }
+  #portada .portada__head { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 2rem 4rem; align-items: end; }
+  #portada h1 { margin: 0; font-size: clamp(2.25rem, 4.4vw, 4.25rem); font-weight: 600; line-height: 1; letter-spacing: -0.04em; }
+  #portada .portada__lado { display: grid; gap: 1.5rem; }
+  #portada .portada__acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  #portada .portada__cine { margin: clamp(2rem, 4vw, 3rem) auto 0; max-width: max(40rem, calc((100svh - 9rem) * 16 / 9)); }
+  #portada .portada__marco { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-2); background: #123845; border: 1px solid color-mix(in srgb, var(--color-7) 24%, transparent); box-shadow: var(--shadow-1); }
+  #portada video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #portada .portada__pausa { position: absolute; right: 0.875rem; bottom: 0.875rem; min-height: 2.75rem; padding: 0 1rem; border: 0; border-radius: var(--radius-3); background: var(--color-1); color: var(--color-2); cursor: pointer; }
+  #portada .portada__pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+  #portada .portada__pasos button { width: 100%; min-height: 2.75rem; padding: 0.75rem 0 0; text-align: left; font: inherit; font-size: 0.9375rem; line-height: 1.35; color: color-mix(in srgb, var(--color-2) 66%, transparent); background: none; border: 0; border-top: 2px solid color-mix(in srgb, var(--color-2) 22%, transparent); cursor: pointer; }
+  #portada .portada__pasos button[aria-current="step"] { color: var(--color-2); border-top-color: var(--color-4); }
+  #portada figcaption { margin-top: 1rem; }
+
+  #caso { background: var(--color-1); }
+  #voices { background: var(--color-6); }
+  #capas { position: relative; background: var(--color-1); color: var(--color-2); }
+  #capas .capas__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); grid-template-rows: auto repeat(3, auto); column-gap: 4rem; row-gap: 1.75rem; align-content: center; }
+  #capas h2 { grid-column: 1; margin: 0 0 1rem; font-size: clamp(2rem, 3.6vw, 3.25rem); }
+  #capas .capa { display: contents; }
+  #capas .capa__txt { grid-column: 1; transition: opacity 0.4s; }
+  #capas .capa__txt h3 { margin-bottom: 0.375rem; }
+  #capas .capa__placa { grid-column: 2; grid-row: 1 / span 4; place-self: center; width: min(100%, 38rem); aspect-ratio: 16 / 9; overflow: hidden; border-radius: 1rem; border: 1px solid color-mix(in srgb, var(--color-4) 55%, transparent); background: var(--color-8); box-shadow: var(--shadow-1); transform: translateY(var(--y)) rotateX(52deg) rotateZ(-34deg); transition: transform 0.7s cubic-bezier(0.16, 0.84, 0.3, 1), opacity 0.4s; }
+  #capas .capa__placa img { width: 100%; height: 100%; object-fit: cover; }
+  #capas .capa[data-capa="0"] .capa__placa { --y: -9.5rem; z-index: 3; }
+  #capas .capa[data-capa="1"] .capa__placa { --y: 0rem; z-index: 2; }
+  #capas .capa[data-capa="2"] .capa__placa { --y: 9.5rem; z-index: 1; }
+  #capas .capa__placa ul { display: grid; gap: 0.5rem; height: 100%; margin: 0; padding: 1.25rem; list-style: none; align-content: center; }
+  #capas .capa__placa li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.625rem 0.875rem; border-radius: 0.625rem; background: var(--color-6); font-size: 0.9375rem; }
+  #capas .capa__placa li b { color: var(--color-4); text-align: right; }
+  #capas table { width: 100%; height: 100%; padding: 1rem 1.25rem; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+  #capas caption { caption-side: bottom; padding: 0 0 0.75rem; font-size: 0.8125rem; color: var(--color-9); }
+  #capas th, #capas td { padding: 0.375rem 1rem; text-align: left; border-bottom: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent); }
+  #capas th { color: var(--color-9); font-weight: 600; }
+  @media (min-width: 64rem) and (min-height: 40rem) {
+    #capas.is-scroll { height: 300vh; }
+    #capas.is-scroll .capas__fija { position: sticky; top: 0; height: 100vh; display: grid; align-items: center; }
+    #capas.is-scroll .capa__txt, #capas.is-scroll .capa__placa { opacity: 0.32; }
+    #capas.is-scroll .capa__txt { opacity: 0.45; }
+    #capas.is-scroll[data-activa="1"] .capa[data-capa="0"] .capa__placa, #capas.is-scroll[data-activa="2"] .capa[data-capa="0"] .capa__placa { --y: -14rem; opacity: 0.1; }
+    #capas.is-scroll[data-activa="2"] .capa[data-capa="1"] .capa__placa { --y: -8rem; opacity: 0.14; }
+    #capas.is-scroll[data-activa="0"] [data-capa="0"] > *, #capas.is-scroll[data-activa="1"] [data-capa="1"] > *, #capas.is-scroll[data-activa="2"] [data-capa="2"] > * { opacity: 1; }
+  }
+  #capas:not(.is-scroll) { padding-block: var(--space-2); }
+  @media (max-width: 63.99rem) {
+    #portada .portada__head { grid-template-columns: 1fr; }
+    #portada .portada__marco { aspect-ratio: 4 / 5; }
+    #portada .portada__pasos { grid-template-columns: 1fr 1fr; }
+    #capas .capas__grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+    #capas .capa { display: grid; gap: 1rem; min-width: 0; }
+    #capas .capa__txt, #capas .capa__placa, #capas h2 { grid-column: 1; }
+    #capas .capa__placa { grid-row: auto; width: 100%; transform: none; }
+    #capas .capa__placa--reglas, #capas .capa__placa--datos { aspect-ratio: auto; }
+    #capas .capa__placa li { font-size: 0.8125rem; }
+    #capas table { font-size: 0.8125rem; }
+    #capas th, #capas td { padding: 0.375rem 0.5rem; }
+  }
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://autix.pro/#org","name":"Autix","url":"https://autix.pro/","logo":{"@type":"ImageObject","url":"https://autix.pro/logo-autix.png","width":1000,"height":200},"image":"https://autix.pro/og.jpg","description":"Autix diseña y construye sistemas a medida, webs inteligentes y automatizaciones para cualquier negocio.","contactPoint":[{"@type":"ContactPoint","contactType":"ventas","telephone":"+56992103974","availableLanguage":"es","areaServed":"CL"}]},{"@type":"WebSite","@id":"https://autix.pro/#website","url":"https://autix.pro/","name":"Autix","inLanguage":"es-CL","publisher":{"@id":"https://autix.pro/#org"}},{"@type":"ProfessionalService","@id":"https://autix.pro/#service","name":"Autix","url":"https://autix.pro/","image":"https://autix.pro/og.jpg","telephone":"+56992103974","areaServed":{"@type":"Country","name":"Chile"},"parentOrganization":{"@id":"https://autix.pro/#org"},"serviceType":["Desarrollo de sistemas a medida","Webs inteligentes","Automatización de procesos","Asistentes de IA"],"knowsAbout":["Software a medida","Sistemas de gestión","ERP","Punto de venta","Agenda y reservas","Inventario","Automatización"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios de Autix","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sistemas a medida","description":"Software de gestión construido alrededor de los procesos de cada negocio: ventas, agenda, inventario, clientes, cobros y reportes.","provider":{"@id":"https://autix.pro/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Webs inteligentes","description":"Sitios web conectados al sistema del negocio: reservas, catálogo y pagos online.","provider":{"@id":"https://autix.pro/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatizaciones y asistentes de IA","description":"Asistentes opcionales que atienden clientes o permiten al equipo consultar y registrar desde el chat.","provider":{"@id":"https://autix.pro/#org"}}}]}},{"@type":"ItemList","name":"Sistemas hechos por Autix","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"velOS","description":"ERP operativo: producción, inventario, ventas, reparto y cobranza conectados en una sola plataforma.","url":"https://velos.autix.pro/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Merka POS","description":"Punto de venta: ventas por peso o unidad, inventario, crédito, caja y rentabilidad.","url":"https://merkapos.pro/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"AgendaOS","description":"Reservas y servicios: profesionales, disponibilidad, caja y confirmaciones automáticas.","url":"https://agendaos.pro/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Holu","description":"Sistema para restaurantes: menú QR, pedidos, cocina, caja y delivery en tiempo real.","url":"https://holu.pro/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Métrikas","description":"Gestión de academias de fútbol: jugadores, asistencia, evaluaciones y pagos.","url":"https://metrikas.pro/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}},{"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"Goat League","description":"Sistema para torneos con portal público: equipos, fixtures, resultados, posiciones y pagos.","url":"https://goatleague2026.vercel.app/","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://autix.pro/#org"}}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es un sistema a medida y en qué se diferencia de un software normal?","acceptedAnswer":{"@type":"Answer","text":"Un software normal te da funciones fijas y eres tú quien adapta su forma de trabajar. Un sistema a medida se construye después de entender cómo opera tu negocio: tus procesos, tu vocabulario y tus reglas. Incluye solo los módulos que usas, se conecta con cómo trabaja tu equipo hoy y evoluciona cuando tu negocio cambia."}},{"@type":"Question","name":"¿Sirve para mi tipo de negocio?","acceptedAnswer":{"@type":"Answer","text":"Sí. No partimos de un molde por rubro, partimos de cómo funciona tu negocio. Podemos construir sistemas para una tienda de mascotas, una heladería, un estudio jurídico, una clínica, un restaurante, una distribuidora o cualquier negocio que hoy lleve sus procesos en planillas, cuadernos o varios programas que no se hablan. Si tu rubro no está en esa lista, también."}},{"@type":"Question","name":"¿Qué puede incluir mi sistema?","acceptedAnswer":{"@type":"Answer","text":"Lo que tu operación necesite. Algunos de los bloques con los que trabajamos: Ventas y caja: punto de venta, pedidos y boletas Agenda y reservas: citas, profesionales y recordatorios Inventario: stock en tiempo real con alertas Clientes: ficha, historial y crédito asignado Cobros y pagos: deudas, abonos y vencimientos Logística y producción: rutas, entregas, lotes y costos Reportes: cierre del día y estado del mes, sin planillas"}},{"@type":"Question","name":"¿Solo hacen sistemas o también webs?","acceptedAnswer":{"@type":"Answer","text":"Hacemos sistemas completos, webs inteligentes conectadas a tu sistema (reservas, catálogo o pagos online) y automatizaciones. Eliges qué necesitas: no es un paquete cerrado."}},{"@type":"Question","name":"¿Tengo que usar agentes de IA?","acceptedAnswer":{"@type":"Answer","text":"No. Los asistentes de IA son un módulo opcional. Algunos negocios prefieren un sistema simple; otros suman un asistente que atiende clientes por WhatsApp o que opera el sistema desde Telegram. Lo decidimos según lo que tu negocio necesite, no al revés."}},{"@type":"Question","name":"¿Qué sistemas de Autix ya están funcionando?","acceptedAnswer":{"@type":"Answer","text":"Son sistemas hechos por Autix que ya están en uso: velOS (producción, inventario, ventas, reparto y cobranza), Merka POS (punto de venta), AgendaOS (reservas y servicios), Holu (restaurantes), Métrikas (academias de fútbol) y Goat League (torneos con portal público). Puedes abrirlos y ver cómo se ven por dentro. El tuyo se construye según cómo trabaja tu negocio."}},{"@type":"Question","name":"¿Cuánto tiempo toma implementar velOS en mi empresa?","acceptedAnswer":{"@type":"Answer","text":"Depende de la complejidad y cantidad de módulos que tu operación necesite. El proceso comienza con un levantamiento de cómo trabaja tu empresa hoy, seguido del diseño y desarrollo de los módulos específicos, y termina con la puesta en marcha junto a tu equipo, y, si los quieres, la configuración de asistentes de IA. Cada implementación tiene un alcance distinto porque cada empresa es distinta — te damos un plazo concreto después de conocer tu operación."}},{"@type":"Question","name":"¿Necesito cambiar cómo trabaja mi equipo para usar velOS?","acceptedAnswer":{"@type":"Answer","text":"No. La idea de construirlo a medida es exactamente lo contrario: el sistema se adapta a tus procesos actuales, no al revés. Si hoy tu conductor recibe la ruta por WhatsApp, seguirá siendo así, solo que ahora la información sale directamente del sistema. Si tu vendedor usa un lenguaje particular para describir un pedido, el sistema lo habla igual, porque se configura con ese lenguaje. Cada usuario ve solo lo que le corresponde según su rol — administración, ventas, conducción o producción — así que la curva de aprendizaje es mínima para cada persona."}},{"@type":"Question","name":"¿Qué pasa después de que el sistema esté funcionando? ¿Hay soporte?","acceptedAnswer":{"@type":"Answer","text":"Sí. Autix acompaña el sistema después de la puesta en marcha: soporte ante cualquier falla o duda, y evolución continua a medida que tu empresa crece o cambian sus necesidades. Si mañana agregas una nueva línea de producción, un nuevo canal de venta o necesitas un reporte que hoy no existe, el sistema se ajusta — porque fue construido pensando en que tu negocio no se queda quieto."}},{"@type":"Question","name":"¿Dónde vive la información? ¿Es seguro tener todo mi negocio en un solo sistema?","acceptedAnswer":{"@type":"Answer","text":"Tu información se almacena en infraestructura en la nube con cifrado en tránsito y en reposo, respaldo y control de acceso por rol — cada usuario solo ve lo que su función necesita. El acceso al sistema queda restringido a las personas que tú autorices."}},{"@type":"Question","name":"¿Cumple con la Ley 21.719 de protección de datos personales?","acceptedAnswer":{"@type":"Answer","text":"Cada sistema se diseña considerando las obligaciones de la Ley 21.719, que entra en vigencia el 1 de diciembre de 2026 y crea la Agencia de Protección de Datos Personales (APDP). Esto incluye consentimiento y base de licitud para cada tratamiento, capacidad de responder los derechos ARCOP del titular (acceso, rectificación, cancelación, oposición y portabilidad), minimización de datos, medidas de seguridad y registro de actividades de tratamiento. Autix acompaña a cada cliente en la adecuación de su operación antes de esa fecha. De todos modos, el cumplimiento normativo también depende de cómo tu empresa opera: recomendamos validarlo con un abogado especialista."}}]}]}</script>
+</head>
+<body class="m-text">
+<a class="skip-link m-text-6" href="#main">Saltar al contenido</a>
+
+<header class="nav on-dark" id="nav" data-8b-section="navigation">
+  <nav class="nav__bar" aria-label="Principal">
+    <a class="nav__brand" href="#portada" aria-label="Autix, volver arriba">
+      <img class="nav__logo" src="logo-autix.png" width="1000" height="200" alt="" aria-hidden="true">
+    </a>
+    <ul class="nav__links m-text-6">
+      <li><a class="m-link-2" href="#capas">Cómo es</a></li><li><a class="m-link-2" href="#caso">En acción</a></li><li><a class="m-link-2" href="#voices">Sistemas</a></li><li><a class="m-link-2" href="#tune">Arma el tuyo</a></li><li><a class="m-link-2" href="#setup">Proceso</a></li><li><a class="m-link-2" href="#faq">Preguntas</a></li>
+    </ul>
+    <a class="m-btn-3 nav__cta" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20una%20demo%20de%20un%20sistema%20a%20medida%20para%20mi%20negocio" target="_blank" rel="noopener"><span class="m-btn__label">Agenda una demo</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+    <button class="m-icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+  </nav>
+  <div class="menu" id="menu" data-lenis-prevent hidden role="dialog" aria-modal="true" aria-label="Menú">
+    <button class="m-icon-btn menu__close" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <ul class="menu__links m-text-5">
+      <li><a class="m-link-2" href="#capas">Cómo es</a></li><li><a class="m-link-2" href="#caso">En acción</a></li><li><a class="m-link-2" href="#voices">Sistemas</a></li><li><a class="m-link-2" href="#tune">Arma el tuyo</a></li><li><a class="m-link-2" href="#setup">Proceso</a></li><li><a class="m-link-2" href="#faq">Preguntas</a></li>
+    </ul>
+    <a class="m-btn" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20una%20demo%20de%20un%20sistema%20a%20medida%20para%20mi%20negocio" target="_blank" rel="noopener"><span class="m-btn__label">Agenda una demo</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="portada on-dark" id="portada" data-8b-section="hero" aria-labelledby="portada-title">
+  <div class="l-wrap">
+    <div class="portada__head">
+      <h1 id="portada-title">Tu cliente pide.<br>Tu sistema hace el resto.</h1>
+      <div class="portada__lado">
+        <p class="m-text-4">Autix construye sistemas a medida: ventas, agenda, stock, cobros y avisos por WhatsApp, según cómo trabaja tu negocio.</p>
+        <div class="portada__acciones">
+          <a class="m-btn" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20vi%20el%20video%20de%20su%20sistema%20y%20quiero%20uno%20para%20mi%20negocio" target="_blank" rel="noopener"><span class="m-btn__label">Agenda una demo</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+          <a class="m-link m-text-6" href="#capas">Ver cómo funciona</a>
+        </div>
+      </div>
+    </div>
+    <figure class="portada__cine">
+      <div class="portada__marco">
+        <video id="portada-video" muted playsinline loop preload="none" aria-label="Recorrido de un sistema real: pedido desde el celular, panel de pedidos, caja e invitaciones"></video>
+        <button class="portada__pausa m-text-7" type="button" id="portada-pausa">Pausar</button>
+      </div>
+      <ol class="portada__pasos" id="portada-pasos"></ol>
+      <figcaption class="m-text-7">Grabación de un sistema real, con datos de ejemplo.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="capas" id="capas" aria-labelledby="capas-title">
+  <div class="capas__fija">
+    <div class="capas__grid l-wrap">
+      <h2 class="m-text-3" id="capas-title">Debajo de cada pantalla, un sistema entero.</h2>
+      <div class="capa" data-capa="0">
+        <div class="capa__txt"><h3 class="m-text-5">La pantalla que usa tu equipo</h3><p class="m-text-8">Pedidos, caja y clientes en palabras de tu negocio, desde el computador o el celular.</p></div>
+        <div class="capa__placa capa__placa--pantalla"><img src="casos/flujo-3-avisa.jpg" width="1280" height="720" alt="Panel de pedidos con su estado" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="capa" data-capa="1">
+        <div class="capa__txt"><h3 class="m-text-5">Las reglas que trabajan solas</h3><p class="m-text-8">Lo que hoy recuerda una persona queda escrito en el sistema y se ejecuta siempre igual.</p></div>
+        <div class="capa__placa capa__placa--reglas"><ul>
+          <li><span>Cambia la etapa del pedido</span><b>Avisa por WhatsApp</b></li>
+          <li><span>El cliente comparte su ubicación</span><b>Calcula el delivery</b></li>
+          <li><span>Se cobra en la caja</span><b>Descuenta el stock</b></li>
+          <li><span>Compra un amigo invitado</span><b>Regala el envío</b></li>
+        </ul></div>
+      </div>
+      <div class="capa" data-capa="2">
+        <div class="capa__txt"><h3 class="m-text-5">Los datos que sostienen todo</h3><p class="m-text-8">Cada venta queda registrada una sola vez y sirve para el stock, la cobranza y el cierre del día.</p></div>
+        <div class="capa__placa capa__placa--datos"><table>
+          <caption>Datos de ejemplo</caption>
+          <tr><th>Pedido</th><th>Cliente</th><th>Total</th><th>Estado</th></tr>
+          <tr><td>#128</td><td>Camila R.</td><td>$10.250</td><td>Pendiente</td></tr>
+          <tr><td>#127</td><td>Matías S.</td><td>$10.313</td><td>Preparando</td></tr>
+          <tr><td>#126</td><td>Daniela P.</td><td>$20.963</td><td>En camino</td></tr>
+          <tr><td>#125</td><td>Joaquín F.</td><td>$15.925</td><td>Listo</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="caso on-dark" id="caso" data-8b-section="case-video" aria-labelledby="caso-title">
+  <div class="caso__sheet m-band-3" aria-hidden="true" data-8b-motion="bandRise"></div>
+  <div class="caso__inner l-wrap">
+    <div class="caso__head">
+      <h2 class="m-text-3" id="caso-title" data-8b-motion="captionIn">Del pedido al cobro, en un solo sistema.</h2>
+      <div class="caso__copy">
+        <p class="m-text-4">Un sistema real de pedidos y ventas para un retail con delivery. Míralo funcionar paso a paso, desde que el cliente pide hasta que cobra y recomienda. Datos de ejemplo.</p>
+      </div>
+    </div>
+    <div class="flow" id="flow">
+      <ol class="flow__steps">
+        <li><button class="flow__step is-active" type="button" data-i="0" aria-pressed="true"><span class="flow__num m-text-6">01 · Pide</span><strong class="m-text-5">El cliente pide solo</strong><span class="flow__more"><span><span class="m-text-8">Entra al catálogo desde el celular y elige los productos y el peso que quiere. No necesita registrarse ni llamar.</span><em class="m-text-7">El pedido llega al panel del local.</em></span></span><i class="flow__bar" aria-hidden="true"></i></button></li>
+        <li><button class="flow__step" type="button" data-i="1" aria-pressed="false"><span class="flow__num m-text-6">02 · Calcula</span><strong class="m-text-5">El delivery se calcula solo</strong><span class="flow__more"><span><span class="m-text-8">Con su ubicación, el sistema mide la distancia al local y muestra el costo del envío según los tramos que define el negocio.</span><em class="m-text-7">A 4,2 km: delivery $3.500.</em></span></span><i class="flow__bar" aria-hidden="true"></i></button></li>
+        <li><button class="flow__step" type="button" data-i="2" aria-pressed="false"><span class="flow__num m-text-6">03 · Avisa</span><strong class="m-text-5">El cliente sabe en qué va</strong><span class="flow__more"><span><span class="m-text-8">Cada vez que el local cambia la etapa (preparando, en camino, entregado), el sistema avisa por WhatsApp. Nadie tiene que escribir.</span><em class="m-text-7">Aviso automático en cada etapa.</em></span></span><i class="flow__bar" aria-hidden="true"></i></button></li>
+        <li><button class="flow__step" type="button" data-i="3" aria-pressed="false"><span class="flow__num m-text-6">04 · Cobra</span><strong class="m-text-5">La caja pesa, cobra y deja la boleta</strong><span class="flow__more"><span><span class="m-text-8">Se elige el producto, se marca el peso y se cobra en efectivo, transferencia, tarjeta o mixto. El stock se descuenta solo.</span><em class="m-text-7">Venta y boleta registradas.</em></span></span><i class="flow__bar" aria-hidden="true"></i></button></li>
+        <li><button class="flow__step" type="button" data-i="4" aria-pressed="false"><span class="flow__num m-text-6">05 · Crece</span><strong class="m-text-5">Cada cliente trae más clientes</strong><span class="flow__more"><span><span class="m-text-8">Cada cliente tiene su link personal: si un amigo nuevo compra con él, tiene delivery gratis, y quien lo invitó gana otro envío gratis.</span><em class="m-text-7">El premio se aplica solo en su próximo pedido.</em></span></span><i class="flow__bar" aria-hidden="true"></i></button></li>
+      </ol>
+      <div class="flow__stage" id="flow-stage" data-mode="portrait">
+        <div class="flow__device"><video muted playsinline preload="metadata" poster="casos/flujo-1-pide.jpg" aria-label="Recorrido de un sistema real de pedidos y ventas"><source src="casos/flujo-1-pide.webm" type="video/webm"><source src="casos/flujo-1-pide.mp4" type="video/mp4"></video></div>
+        <button class="flow__toggle m-text-7" type="button" id="flow-toggle" aria-label="Pausar o reanudar el video">Pausar</button>
+      </div>
+    </div>
+    <div class="caso__cta">
+      <p class="m-text-4">¿Tu negocio tiene una operación parecida? Cuéntanos cómo trabajas hoy y te decimos qué se puede conectar.</p>
+      <a class="m-btn" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20vi%20el%20recorrido%20de%20un%20sistema%20real%20y%20quiero%20algo%20parecido%20para%20mi%20negocio" target="_blank" rel="noopener"><span class="m-btn__label">Quiero algo así para mi negocio</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="voices on-dark" id="voices" data-8b-section="testimonials" aria-labelledby="voices-title">
+  <div class="voices__sheet m-band-3" aria-hidden="true" data-8b-motion="bandRise"></div>
+  <div class="sist__inner l-wrap">
+    <div class="sist__head">
+      <h2 class="m-text-2" id="voices-title" data-8b-motion="captionIn">Sistemas reales. Ábrelos y míralos funcionar.</h2>
+      <p class="m-text-4">Estos sistemas hechos por Autix ya están en uso. <span class="hover-only">Pasa el mouse por cada carpeta, ábrelos</span><span class="touch-only">Toca cada carpeta, ábrelos</span> y comprueba cómo se siente algo construido a la medida de un negocio.</p>
+    </div>
+    <ul class="sist__grid">
+      <li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="velOS: Producción, Inventario, Reparto, Cobranza" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a2 2 0 002 2h16a2 2 0 002-2V8l-7 5V8l-7 5V4a2 2 0 00-2-2H4a2 2 0 00-2 2z"/><path d="M17 18h1M12 18h1M7 18h1"/></svg><span class="ifd__lbl">Producción</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="ifd__lbl">Inventario</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 00-2-2H4a2 2 0 00-2 2v11a1 1 0 001 1h2"/><path d="M15 18H9M19 18h2a1 1 0 001-1v-3.65a1 1 0 00-.22-.62l-3.48-4.35A1 1 0 0017.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span class="ifd__lbl">Reparto</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg><span class="ifd__lbl">Cobranza</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-velOS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-velOS)"/></svg>
+            <h3 class="ifd__title">velOS</h3>
+            <div class="ifd__tags"><span>Producción</span><span>Inventario</span><span>Reparto</span><span>Cobranza</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a2 2 0 002 2h16a2 2 0 002-2V8l-7 5V8l-7 5V4a2 2 0 00-2-2H4a2 2 0 00-2 2z"/><path d="M17 18h1M12 18h1M7 18h1"/></svg></i><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></i><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 00-2-2H4a2 2 0 00-2 2v11a1 1 0 001 1h2"/><path d="M15 18H9M19 18h2a1 1 0 001-1v-3.65a1 1 0 00-.22-.62l-3.48-4.35A1 1 0 0017.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></i><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">ERP operativo</p>
+          <p class="m-text-8">Producción, inventario, ventas, reparto y cobranza conectados en una sola plataforma operativa.</p>
+          <a class="m-link m-text-6" href="https://velos.autix.pro/" target="_blank" rel="noopener">Abrir velOS</a>
+        </div>
+      </li><li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="Merka POS: Ventas, Inventario, Crédito, Reportes" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8h-6a2 2 0 100 4h4a2 2 0 110 4H8"/><path d="M12 17.5v-11"/></svg><span class="ifd__lbl">Ventas</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="ifd__lbl">Inventario</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg><span class="ifd__lbl">Crédito</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span class="ifd__lbl">Reportes</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-Merka-POS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-Merka-POS)"/></svg>
+            <h3 class="ifd__title">Merka POS</h3>
+            <div class="ifd__tags"><span>Ventas</span><span>Inventario</span><span>Crédito</span><span>Reportes</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8h-6a2 2 0 100 4h4a2 2 0 110 4H8"/><path d="M12 17.5v-11"/></svg></i><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></i><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg></i><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">POS y retail</p>
+          <p class="m-text-8">Ventas por peso o unidad, inventario, crédito, caja y rentabilidad desde una sola operación.</p>
+          <a class="m-link m-text-6" href="https://merkapos.pro/" target="_blank" rel="noopener">Abrir Merka POS</a>
+        </div>
+      </li><li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="AgendaOS: Agenda, Profesionales, Servicios, Caja" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span class="ifd__lbl">Agenda</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><span class="ifd__lbl">Profesionales</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><path d="M8 11h8M8 15h5"/></svg><span class="ifd__lbl">Servicios</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg><span class="ifd__lbl">Caja</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-AgendaOS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-AgendaOS)"/></svg>
+            <h3 class="ifd__title">AgendaOS</h3>
+            <div class="ifd__tags"><span>Agenda</span><span>Profesionales</span><span>Servicios</span><span>Caja</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></i><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><path d="M8 11h8M8 15h5"/></svg></i><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">Reservas y servicios</p>
+          <p class="m-text-8">Servicios, profesionales, disponibilidad, caja y confirmaciones automáticas, sin cruces de horario.</p>
+          <a class="m-link m-text-6" href="https://agendaos.pro/" target="_blank" rel="noopener">Abrir AgendaOS</a>
+        </div>
+      </li><li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="Holu: Mesas QR, Cocina, Caja, Delivery" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 14v3M14 21h3M18 18h3v3"/></svg><span class="ifd__lbl">Mesas QR</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h2a2 2 0 002-2V2"/><path d="M7 2v20M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zM19 15v7"/></svg><span class="ifd__lbl">Cocina</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8h-6a2 2 0 100 4h4a2 2 0 110 4H8"/><path d="M12 17.5v-11"/></svg><span class="ifd__lbl">Caja</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 00-2-2H4a2 2 0 00-2 2v11a1 1 0 001 1h2"/><path d="M15 18H9M19 18h2a1 1 0 001-1v-3.65a1 1 0 00-.22-.62l-3.48-4.35A1 1 0 0017.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span class="ifd__lbl">Delivery</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-Holu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-Holu)"/></svg>
+            <h3 class="ifd__title">Holu</h3>
+            <div class="ifd__tags"><span>Mesas QR</span><span>Cocina</span><span>Caja</span><span>Delivery</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 14v3M14 21h3M18 18h3v3"/></svg></i><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h2a2 2 0 002-2V2"/><path d="M7 2v20M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zM19 15v7"/></svg></i><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8h-6a2 2 0 100 4h4a2 2 0 110 4H8"/><path d="M12 17.5v-11"/></svg></i><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 00-2-2H4a2 2 0 00-2 2v11a1 1 0 001 1h2"/><path d="M15 18H9M19 18h2a1 1 0 001-1v-3.65a1 1 0 00-.22-.62l-3.48-4.35A1 1 0 0017.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">Restaurantes</p>
+          <p class="m-text-8">Menú QR, pedidos, llamados de mesa, cocina, caja, delivery y administración en tiempo real.</p>
+          <a class="m-link m-text-6" href="https://holu.pro/" target="_blank" rel="noopener">Abrir Holu</a>
+        </div>
+      </li><li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="Métrikas: Jugadores, Asistencia, Evaluaciones, Pagos" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><span class="ifd__lbl">Jugadores</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg><span class="ifd__lbl">Asistencia</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span class="ifd__lbl">Evaluaciones</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg><span class="ifd__lbl">Pagos</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-Métrikas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-Métrikas)"/></svg>
+            <h3 class="ifd__title">Métrikas</h3>
+            <div class="ifd__tags"><span>Jugadores</span><span>Asistencia</span><span>Evaluaciones</span><span>Pagos</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></i><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></i><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></i><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">Academias de fútbol</p>
+          <p class="m-text-8">Jugadores, convocatorias, asistencia, evaluaciones, pagos y evolución individual por categoría.</p>
+          <a class="m-link m-text-6" href="https://metrikas.pro/" target="_blank" rel="noopener">Abrir Métrikas</a>
+        </div>
+      </li><li class="sist__item">
+        <div class="ifd" role="button" tabindex="0" aria-expanded="false" aria-label="Goat League: Equipos, Fixture, Posiciones, Portal" style="--spread:70px;--rs:8.333">
+          <div class="ifd__glow" aria-hidden="true"></div>
+          <div class="ifd__back" aria-hidden="true"><svg><path/></svg></div>
+          <div class="ifd__icons" aria-hidden="true"><div class="ifd__tile" style="--k:-1.5;--i:0"><div class="ifd__in" style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><span class="ifd__lbl">Equipos</span></div></div><div class="ifd__tile" style="--k:-0.5;--i:1"><div class="ifd__in" style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span class="ifd__lbl">Fixture</span></div></div><div class="ifd__tile" style="--k:0.5;--i:2"><div class="ifd__in" style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span class="ifd__lbl">Posiciones</span></div></div><div class="ifd__tile" style="--k:1.5;--i:3"><div class="ifd__in" style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span class="ifd__lbl">Portal público</span></div></div></div>
+          <div class="ifd__front">
+            <svg aria-hidden="true"><defs><linearGradient id="ifd-edge-Goat-League" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.38)"/><stop offset=".35" stop-color="rgba(255,255,255,.1)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path stroke="url(#ifd-edge-Goat-League)"/></svg>
+            <h3 class="ifd__title">Goat League</h3>
+            <div class="ifd__tags"><span>Equipos</span><span>Fixture</span><span>Posiciones</span><span>Portal</span></div>
+            <span class="ifd__pill" aria-hidden="true"><i style="background:linear-gradient(135deg,#ff9559,#e5531a)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></i><i style="background:linear-gradient(135deg,#1f7a92,#0f3a4a)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i><i style="background:linear-gradient(135deg,#2fc7e4,#0e7a96)"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></i><i style="background:linear-gradient(135deg,#8b6cff,#4b2fd0)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></i></span>
+          </div>
+        </div>
+        <div class="sist__text">
+          <p class="m-text-6 sist__kicker">Torneos y ligas</p>
+          <p class="m-text-8">Sistema para torneos con web pública incluida, conectada al sistema que lleva el control: equipos, fixtures, resultados, posiciones, goleadores y pagos.</p>
+          <a class="m-link m-text-6" href="https://goatleague2026.vercel.app/" target="_blank" rel="noopener">Abrir Goat League</a>
+        </div>
+      </li>
+    </ul>
+    <div class="sist__cta">
+      <p class="m-text-3">El siguiente puede ser el tuyo.</p>
+      <a class="m-btn" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20contarles%20mi%20caso" target="_blank" rel="noopener"><span class="m-btn__label">Contarnos mi caso</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="tune" id="tune" data-8b-section="caption-styles" aria-labelledby="tune-title">
+  <div class="tune__sheet m-band-2" aria-hidden="true"></div>
+  <div class="tune__inner l-wrap">
+    <div class="tune__stage">
+      <p class="tune__meta m-text-6"><span><i aria-hidden="true"></i>Tu sistema, en vivo</span><span class="tune__count"><b>6</b> de 6 módulos</span></p>
+      <ul class="tune__mods"><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8h-6a2 2 0 100 4h4a2 2 0 110 4H8"/><path d="M12 17.5v-11"/></svg><span class="m-text-6">Punto de venta</span></li><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span class="m-text-6">Agenda y reservas</span></li><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="m-text-6">Inventario</span></li><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 000 4h4v-4z"/></svg><span class="m-text-6">Cobros</span></li><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><span class="m-text-6">Clientes</span></li><li class="tune__mod"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span class="m-text-6">Reportes</span></li></ul>
+      <p class="tune__tagline m-text-3">Lo registras una vez. <span>Tu sistema lo actualiza en todas partes.</span></p>
+    </div>
+    <div class="tune__body">
+      <div class="tune__head">
+        <h2 class="m-text-3" id="tune-title" data-8b-motion="captionIn">Arma tu sistema.</h2>
+        <p class="m-text-4">Marca lo que tu negocio hace hoy y armamos solo los módulos que lo resuelven. Todo queda conectado: lo que registras en uno se actualiza en los demás. Y si lo necesitas, sumamos una web inteligente o un asistente.</p>
+      </div>
+      <ul class="tune__settings">
+        <li class="tune__row"><h3 class="m-text-5">Vendo en mostrador</h3><p class="m-text-8">Punto de venta con boleta rápida.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li><li class="tune__row"><h3 class="m-text-5">Atiendo con citas o reservas</h3><p class="m-text-8">Agenda online para tus clientes y tu equipo.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li><li class="tune__row"><h3 class="m-text-5">Manejo productos o insumos</h3><p class="m-text-8">Stock en tiempo real, con alertas.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li><li class="tune__row"><h3 class="m-text-5">Cobro después o vendo a crédito</h3><p class="m-text-8">Deuda por cliente, abonos y vencimientos.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li><li class="tune__row"><h3 class="m-text-5">Quiero conocer a mis clientes</h3><p class="m-text-8">Ficha e historial de cada cliente.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li><li class="tune__row"><h3 class="m-text-5">Quiero ver cómo voy</h3><p class="m-text-8">Reportes y cierre del día, sin planillas.</p><span class="tune__ctl tune__toggle" aria-hidden="true"><i></i></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="setup" id="setup" data-8b-section="how-it-works" aria-labelledby="setup-title">
+  <div class="setup__sheet m-band-2" aria-hidden="true"></div>
+  <div class="setup__inner l-wrap">
+    <div class="setup__head">
+      <h2 class="m-text-3" id="setup-title" data-8b-motion="captionIn">Así trabajamos contigo.</h2>
+      <p class="m-text-4">De la primera conversación al sistema andando, en tres etapas y sin sorpresas. El plazo depende del alcance: te lo damos concreto después de conocer tu operación.</p>
+    </div>
+    <ol class="setup__steps">
+      <li class="setup__card" style="--setup-i:0">
+        <p class="setup__num m-text-2" aria-hidden="true">1</p>
+        <div class="setup__copy"><h3 class="m-text-5">Levantamiento</h3><p class="m-text-8">Recorremos cómo trabaja tu empresa hoy: qué se produce, qué se vende, quién hace qué y en qué parte se pierde tiempo.</p></div>
+        <div class="setup__ui m-text-6" aria-hidden="true">
+          <p class="setup__check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Qué se produce y qué se vende</p>
+          <p class="setup__check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Quién hace qué</p>
+          <p class="setup__check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Dónde se pierde tiempo</p>
+        </div>
+      </li>
+      <li class="setup__card" style="--setup-i:1">
+        <p class="setup__num m-text-2" aria-hidden="true">2</p>
+        <div class="setup__copy"><h3 class="m-text-5">Diseño y desarrollo</h3><p class="m-text-8">Construimos solo los módulos que tu operación necesita, con tus procesos y tu vocabulario. No adaptas tu negocio a una plantilla.</p></div>
+        <div class="setup__ui m-text-6" aria-hidden="true">
+          <p class="setup__option setup__option--on">Módulos a tu medida<span>Incluido</span></p>
+          <p class="setup__option">Plantilla genérica<span>No</span></p>
+        </div>
+      </li>
+      <li class="setup__card on-dark" style="--setup-i:2">
+        <p class="setup__num m-text-2" aria-hidden="true">3</p>
+        <div class="setup__copy"><h3 class="m-text-5">Puesta en marcha</h3><p class="m-text-8">Lo dejamos andando con tu equipo y te acompañamos en los primeros días. Después seguimos evolucionándolo contigo.</p></div>
+        <div class="setup__ui" aria-hidden="true">
+          <p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Tu equipo ya lo está usando.</span></p>
+          <p class="m-caption-2"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Todo conectado y funcionando.</span></p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="faq__sheet m-band" aria-hidden="true"></div>
+  <div class="faq__inner l-wrap">
+    <div class="faq__head">
+      <h2 class="m-text-3" id="faq-title" data-8b-motion="captionIn">Todo lo que necesitas saber.</h2>
+      <p class="m-text-8">Respuestas claras sobre cómo trabajamos, qué incluye un sistema a medida y cómo cuidamos tus datos.</p>
+    </div>
+    <div class="faqc">
+      <div class="faqc__tabs" role="tablist" aria-label="Categorías de preguntas"><span class="faqc__pill" aria-hidden="true"></span><button class="faqc__tab" type="button" role="tab" id="faqc-t0" aria-controls="faqc-p0" aria-selected="true">General</button><button class="faqc__tab" type="button" role="tab" id="faqc-t1" aria-controls="faqc-p1" aria-selected="false">El proyecto</button><button class="faqc__tab" type="button" role="tab" id="faqc-t2" aria-controls="faqc-p2" aria-selected="false">Datos y ley</button></div>
+      <div class="faqc__panels"><div class="faqc__panel is-active" role="tabpanel" id="faqc-p0" aria-labelledby="faqc-t0"><div class="faqc__item is-open"><button class="faqc__q" type="button" aria-expanded="true" aria-controls="faqc-a0-0" id="faqc-q0-0"><span>¿Qué es un sistema a medida y en qué se diferencia de un software normal?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-0" role="region" aria-labelledby="faqc-q0-0"><div><p class="m-text">Un software normal te da funciones fijas y eres tú quien adapta su forma de trabajar. Un sistema a medida se construye después de entender cómo opera tu negocio: tus procesos, tu vocabulario y tus reglas.</p><p class="m-text">Incluye solo los módulos que usas, se conecta con cómo trabaja tu equipo hoy y evoluciona cuando tu negocio cambia.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a0-1" id="faqc-q0-1"><span>¿Sirve para mi tipo de negocio?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-1" role="region" aria-labelledby="faqc-q0-1"><div><p class="m-text">Sí. No partimos de un molde por rubro, partimos de cómo funciona tu negocio. Podemos construir sistemas para una tienda de mascotas, una heladería, un estudio jurídico, una clínica, un restaurante, una distribuidora o cualquier negocio que hoy lleve sus procesos en planillas, cuadernos o varios programas que no se hablan.</p><p class="m-text">Si tu rubro no está en esa lista, también.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a0-2" id="faqc-q0-2"><span>¿Qué puede incluir mi sistema?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-2" role="region" aria-labelledby="faqc-q0-2"><div><p class="m-text">Lo que tu operación necesite. Algunos de los bloques con los que trabajamos:</p><ul class="m-text"><li><strong>Ventas y caja:</strong> punto de venta, pedidos y boletas</li><li><strong>Agenda y reservas:</strong> citas, profesionales y recordatorios</li><li><strong>Inventario:</strong> stock en tiempo real con alertas</li><li><strong>Clientes:</strong> ficha, historial y crédito asignado</li><li><strong>Cobros y pagos:</strong> deudas, abonos y vencimientos</li><li><strong>Logística y producción:</strong> rutas, entregas, lotes y costos</li><li><strong>Reportes:</strong> cierre del día y estado del mes, sin planillas</li></ul></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a0-3" id="faqc-q0-3"><span>¿Solo hacen sistemas o también webs?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-3" role="region" aria-labelledby="faqc-q0-3"><div><p class="m-text">Hacemos sistemas completos, webs inteligentes conectadas a tu sistema (reservas, catálogo o pagos online) y automatizaciones. Eliges qué necesitas: no es un paquete cerrado.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a0-4" id="faqc-q0-4"><span>¿Tengo que usar agentes de IA?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-4" role="region" aria-labelledby="faqc-q0-4"><div><p class="m-text">No. Los asistentes de IA son un módulo opcional. Algunos negocios prefieren un sistema simple; otros suman un asistente que atiende clientes por WhatsApp o que opera el sistema desde Telegram. Lo decidimos según lo que tu negocio necesite, no al revés.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a0-5" id="faqc-q0-5"><span>¿Qué sistemas de Autix ya están funcionando?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a0-5" role="region" aria-labelledby="faqc-q0-5"><div><p class="m-text">Son sistemas hechos por Autix que ya están en uso: <strong>velOS</strong> (producción, inventario, ventas, reparto y cobranza), <strong>Merka POS</strong> (punto de venta), <strong>AgendaOS</strong> (reservas y servicios), <strong>Holu</strong> (restaurantes), <strong>Métrikas</strong> (academias de fútbol) y <strong>Goat League</strong> (torneos con portal público).</p><p class="m-text">Puedes abrirlos y ver cómo se ven por dentro. El tuyo se construye según cómo trabaja tu negocio.</p></div></div></div></div><div class="faqc__panel" role="tabpanel" id="faqc-p1" aria-labelledby="faqc-t1"><div class="faqc__item is-open"><button class="faqc__q" type="button" aria-expanded="true" aria-controls="faqc-a1-0" id="faqc-q1-0"><span>¿Cuánto tiempo toma implementar mi sistema?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a1-0" role="region" aria-labelledby="faqc-q1-0"><div><p class="m-text">Depende de la complejidad y cantidad de módulos que tu operación necesite. El proceso comienza con un levantamiento de cómo trabaja tu empresa hoy, seguido del diseño y desarrollo de los módulos específicos, y termina con la puesta en marcha junto a tu equipo, y, si los quieres, la configuración de asistentes de IA. Cada implementación tiene un alcance distinto porque cada empresa es distinta — te damos un plazo concreto después de conocer tu operación.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a1-1" id="faqc-q1-1"><span>¿Necesito cambiar cómo trabaja mi equipo para usar el sistema?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a1-1" role="region" aria-labelledby="faqc-q1-1"><div><p class="m-text">No. La idea de construirlo a medida es exactamente lo contrario: el sistema se adapta a tus procesos actuales, no al revés. Si hoy tu conductor recibe la ruta por WhatsApp, seguirá siendo así, solo que ahora la información sale directamente del sistema. Si tu vendedor usa un lenguaje particular para describir un pedido, el sistema lo habla igual, porque se configura con ese lenguaje.</p> <p class="m-text">Cada usuario ve solo lo que le corresponde según su rol — administración, ventas, conducción o producción — así que la curva de aprendizaje es mínima para cada persona.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a1-2" id="faqc-q1-2"><span>¿Qué pasa después de que el sistema esté funcionando? ¿Hay soporte?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a1-2" role="region" aria-labelledby="faqc-q1-2"><div><p class="m-text">Sí. Autix acompaña el sistema después de la puesta en marcha: soporte ante cualquier falla o duda, y evolución continua a medida que tu empresa crece o cambian sus necesidades. Si mañana agregas una nueva línea de producción, un nuevo canal de venta o necesitas un reporte que hoy no existe, el sistema se ajusta — porque fue construido pensando en que tu negocio no se queda quieto.</p></div></div></div></div><div class="faqc__panel" role="tabpanel" id="faqc-p2" aria-labelledby="faqc-t2"><div class="faqc__item is-open"><button class="faqc__q" type="button" aria-expanded="true" aria-controls="faqc-a2-0" id="faqc-q2-0"><span>¿Dónde vive la información? ¿Es seguro tener todo mi negocio en un solo sistema?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a2-0" role="region" aria-labelledby="faqc-q2-0"><div><p class="m-text">Tu información se almacena en infraestructura en la nube con cifrado en tránsito y en reposo, respaldo y control de acceso por rol — cada usuario solo ve lo que su función necesita. El acceso al sistema queda restringido a las personas que tú autorices.</p></div></div></div><div class="faqc__item"><button class="faqc__q" type="button" aria-expanded="false" aria-controls="faqc-a2-1" id="faqc-q2-1"><span>¿Cumple con la Ley 21.719 de protección de datos personales?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faqc__a" id="faqc-a2-1" role="region" aria-labelledby="faqc-q2-1"><div><p class="m-text">Cada sistema se diseña considerando las obligaciones de la Ley 21.719, que <strong>entra en vigencia el 1 de diciembre de 2026</strong> y crea la Agencia de Protección de Datos Personales (APDP). Esto incluye consentimiento y base de licitud para cada tratamiento, capacidad de responder los derechos ARCOP del titular (acceso, rectificación, cancelación, oposición y portabilidad), minimización de datos, medidas de seguridad y registro de actividades de tratamiento.</p> <p class="m-text">Autix acompaña a cada cliente en la adecuación de su operación antes de esa fecha. De todos modos, el cumplimiento normativo también depende de cómo tu empresa opera: recomendamos validarlo con un abogado especialista.</p></div></div></div></div></div>
+      <a class="faqc__cta" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20tengo%20una%20pregunta%20sobre%20sistemas%20a%20medida" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="start on-dark" id="start" data-8b-section="call-to-action" aria-labelledby="start-title">
+  <div class="start__sheet m-band-4" aria-hidden="true"></div>
+  <div class="start__inner l-wrap">
+    <div class="start__window">
+      <div class="plan" aria-hidden="true">
+        <svg class="plan__lines" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+          <line x1="50" y1="50" x2="21" y2="17"/><line x1="50" y1="50" x2="79" y2="14"/><line x1="50" y1="50" x2="90" y2="50"/>
+          <line x1="50" y1="50" x2="76" y2="85"/><line x1="50" y1="50" x2="23" y2="82"/><line x1="50" y1="50" x2="10" y2="50"/>
+        </svg>
+        <span class="plan__ring plan__ring--a"></span><span class="plan__ring plan__ring--b"></span>
+        <span class="plan__core"><img src="mark-autix.png" width="600" height="418" alt="" loading="lazy" decoding="async"></span>
+        <span class="plan__node" style="--x:21;--y:17">Ventas y caja</span>
+        <span class="plan__node" style="--x:79;--y:14">Agenda y reservas</span>
+        <span class="plan__node" style="--x:90;--y:50">Inventario</span>
+        <span class="plan__node" style="--x:76;--y:85">Cobros y deudas</span>
+        <span class="plan__node" style="--x:23;--y:82">Clientes y fichas</span>
+        <span class="plan__node" style="--x:10;--y:50">Reportes</span>
+      </div>
+    </div>
+    <div class="start__copy">
+      <h2 class="m-text-3" id="start-title">Cuéntanos cómo trabaja tu negocio.</h2>
+      <p class="m-text-4">Te mostramos cómo se vería tu sistema a medida. Sin plantillas genéricas, sin módulos que no usas. Solo lo que tu operación necesita.</p>
+      <div class="start__actions">
+        <a class="m-btn" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20una%20demo%20de%20un%20sistema%20a%20medida%20para%20mi%20negocio" target="_blank" rel="noopener"><span class="m-btn__label">Agenda una demo</span><span class="m-btn__wave" aria-hidden="true"><i></i><i></i><i></i></span></a>
+        <a class="m-link m-text-6" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20conversar%20sobre%20un%20sistema%20a%20medida%20para%20mi%20empresa" target="_blank" rel="noopener">Conversemos por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer on-dark" id="footer" data-8b-section="footer" aria-labelledby="footer-title">
+  <div class="footer__sheet m-band-4" aria-hidden="true"></div>
+  <div class="footer__inner l-wrap">
+    <div class="footer__top">
+      <div class="footer__pitch">
+        <a class="footer__mark" href="#portada" aria-label="Autix, volver arriba"><img src="logo-autix.png" width="1000" height="200" alt="" aria-hidden="true"></a>
+        <h2 class="m-text-8" id="footer-title">Sistemas a medida para cualquier negocio.</h2>
+      </div>
+      <div class="footer__cols m-text-6">
+        <div class="footer__col"><h2 class="m-text-6">Autix</h2><ul><li><a class="m-link-2" href="#capas">Sistemas a medida</a></li><li><a class="m-link-2" href="#tune">Para tu negocio</a></li><li><a class="m-link-2" href="#setup">Proceso</a></li><li><a class="m-link-2" href="#faq">Preguntas</a></li></ul></div>
+        <div class="footer__col"><h2 class="m-text-6">Sistemas</h2><ul><li><a class="m-link-2" href="https://velos.autix.pro/" target="_blank" rel="noopener">velOS</a></li><li><a class="m-link-2" href="https://merkapos.pro/" target="_blank" rel="noopener">Merka POS</a></li><li><a class="m-link-2" href="https://agendaos.pro/" target="_blank" rel="noopener">AgendaOS</a></li><li><a class="m-link-2" href="#voices">Ver todos</a></li></ul></div>
+        <div class="footer__col"><h2 class="m-text-6">Contacto</h2><ul><li><a class="m-link-2" href="https://wa.me/56992103974" target="_blank" rel="noopener">WhatsApp</a></li><li><a class="m-link-2" href="https://autix.pro/">autix.pro</a></li><li><a class="m-link-2" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20una%20demo%20de%20un%20sistema%20a%20medida%20para%20mi%20negocio" target="_blank" rel="noopener">Agenda una demo</a></li><li><a class="m-link-2" href="https://wa.me/56992103974?text=Hola%20Autix%2C%20quiero%20contarles%20mi%20caso" target="_blank" rel="noopener">Cuéntanos tu caso</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer__legal m-text-7">
+      <p>© 2026 Autix · Sistemas a medida · Diseñado por <a href="https://alexanderestrada.com/" target="_blank" rel="noopener" style="color:inherit" title="Alexander Estrada">AE</a></p>
+      <ul><li><a class="m-link" href="#faq">Cumplimiento normativo</a></li><li><a class="m-link" href="#portada">Volver arriba</a></li></ul>
+    </div>
+    <p class="footer__note m-text-7">Cada sistema se diseña considerando las obligaciones de la Ley 21.719 de protección de datos personales, que entra en vigencia el 1 de diciembre de 2026. El cumplimiento también depende de cómo opera tu empresa: recomendamos validarlo con un abogado especialista.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script data-8b-part="section-script:nav">
+(() => {
+  const root = document.getElementById('nav');
+  if (!root) return;
+  const bar = root.querySelector('.nav__bar');
+  const toggle = root.querySelector('.nav__toggle');
+  const menu = root.querySelector('.menu');
+  const close = root.querySelector('.menu__close');
+  window.measureNav = () => {
+    document.documentElement.style.setProperty('--page-nav-h', `${Math.ceil(bar.getBoundingClientRect().bottom + 12)}px`);
+  };
+  window.measureNav();
+  addEventListener('resize', window.measureNav);
+  if (!toggle || !menu || !close) return;
+  const open = () => {
+    menu.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+    window.lenis?.stop();
+    close.focus();
+  };
+  const shut = (focusToggle = true) => {
+    menu.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+    window.lenis?.start();
+    if (focusToggle) toggle.focus();
+  };
+  toggle.addEventListener('click', open);
+  close.addEventListener('click', () => shut());
+  menu.addEventListener('click', event => { if (event.target.closest('a')) shut(false); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !menu.hidden) shut(); });
+})();
+</script>
+<script data-8b-part="section-script:flow">
+(() => {
+  const root = document.getElementById('flow');
+  if (!root) return;
+  const stage = root.querySelector('#flow-stage');
+  const video = stage.querySelector('video');
+  const toggle = root.querySelector('#flow-toggle');
+  const btns = [...root.querySelectorAll('.flow__step')];
+  const steps = [
+    { id: 'flujo-1-pide', mode: 'portrait' }, { id: 'flujo-2-calcula', mode: 'portrait' },
+    { id: 'flujo-3-avisa', mode: 'wide' }, { id: 'flujo-4-cobra', mode: 'wide' }, { id: 'flujo-5-crece', mode: 'wide' }
+  ];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let idx = 0, auto = true, visible = false;
+  if (reduced) video.controls = true;
+  const play = () => { if (!reduced && visible) video.play().catch(() => {}); };
+  function load(i) {
+    idx = i;
+    const s = steps[i];
+    stage.dataset.mode = s.mode;
+    video.poster = `casos/${s.id}.jpg`;
+    video.innerHTML = `<source src="casos/${s.id}.webm" type="video/webm"><source src="casos/${s.id}.mp4" type="video/mp4">`;
+    video.loop = !auto;
+    video.load();
+    btns.forEach((b, k) => { b.classList.toggle('is-active', k === i); b.setAttribute('aria-pressed', String(k === i)); b.querySelector('.flow__bar').style.transform = 'scaleX(0)'; });
+    toggle.textContent = 'Pausar';
+    play();
+  }
+  video.addEventListener('timeupdate', () => {
+    if (video.duration) btns[idx].querySelector('.flow__bar').style.transform = `scaleX(${video.currentTime / video.duration})`;
+  });
+  video.addEventListener('ended', () => { if (auto) load((idx + 1) % steps.length); });
+  btns.forEach((b, i) => b.addEventListener('click', () => { auto = false; load(i); }));
+  toggle.addEventListener('click', () => {
+    if (video.paused) { video.play().catch(() => {}); toggle.textContent = 'Pausar'; }
+    else { video.pause(); toggle.textContent = 'Reproducir'; }
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible) { if (!reduced && toggle.textContent === 'Pausar') play(); }
+      else video.pause();
+    }, { threshold: 0.35 }).observe(stage);
+  } else visible = true;
+})();
+</script>
+<script data-8b-part="section-script:faqc">
+(() => {
+  document.querySelectorAll('.faqc').forEach(root => {
+    root.classList.add('faqc--js');
+    const tablist = root.querySelector('.faqc__tabs');
+    const tabs = [...root.querySelectorAll('.faqc__tab')];
+    const panels = [...root.querySelectorAll('.faqc__panel')];
+    tablist.style.setProperty('--n', tabs.length);
+    const setOpen = (panel, i) => panel.querySelectorAll('.faqc__item').forEach((it, k) => {
+      const on = k === i;
+      it.classList.toggle('is-open', on);
+      it.querySelector('.faqc__q').setAttribute('aria-expanded', String(on));
+    });
+    const select = (t, focus) => {
+      tabs.forEach((b, k) => { b.setAttribute('aria-selected', String(k === t)); b.tabIndex = k === t ? 0 : -1; });
+      panels.forEach((p, k) => { p.hidden = k !== t; p.classList.toggle('is-active', k === t); });
+      tablist.style.setProperty('--i', t);
+      setOpen(panels[t], 0);
+      if (focus) tabs[t].focus();
+    };
+    tabs.forEach((b, k) => b.addEventListener('click', () => select(k)));
+    tablist.addEventListener('keydown', e => {
+      const cur = tabs.findIndex(b => b.getAttribute('aria-selected') === 'true');
+      const go = { ArrowRight: cur + 1, ArrowLeft: cur - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (go === undefined) return;
+      e.preventDefault(); select((go + tabs.length) % tabs.length, true);
+    });
+    panels.forEach(p => p.querySelectorAll('.faqc__q').forEach((q, i) => q.addEventListener('click', () => {
+      setOpen(p, q.parentElement.classList.contains('is-open') ? -1 : i);
+    })));
+    select(0);
+  });
+})();
+</script>
+<script data-8b-part="section-script:folders">
+(() => {
+  const L = (w, h, r, d, tw, s) => `M0 ${r}A${r} ${r} 0 0 1 ${r} 0L${tw} 0C${tw + s * 0.55} 0 ${tw + s * 0.45} ${d} ${tw + s} ${d}L${w - r} ${d}A${r} ${r} 0 0 1 ${w} ${d + r}L${w} ${h - r}A${r} ${r} 0 0 1 ${w - r} ${h}L${r} ${h}A${r} ${r} 0 0 1 0 ${h - r}Z`;
+  const R = (w, h, r, d, tw, s) => { const x = w - tw; return `M0 ${d + r}A${r} ${r} 0 0 1 ${r} ${d}L${x - s} ${d}C${x - s * 0.45} ${d} ${x - s * 0.55} 0 ${x} 0L${w - r} 0A${r} ${r} 0 0 1 ${w} ${r}L${w} ${h - r}A${r} ${r} 0 0 1 ${w - r} ${h}L${r} ${h}A${r} ${r} 0 0 1 0 ${h - r}Z`; };
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.ifd').forEach(root => {
+    const front = root.querySelector('.ifd__front');
+    const back = root.querySelector('.ifd__back');
+    const fp = front.querySelector('svg path');
+    const bp = back.querySelector('svg path');
+    const shape = () => {
+      const fd = L(front.offsetWidth, front.offsetHeight, 24, 24, Math.round(front.offsetWidth * 0.42), 46);
+      const bd = R(back.offsetWidth, back.offsetHeight, 24, 24, Math.round(back.offsetWidth * 0.4), 46);
+      front.style.clipPath = `path('${fd}')`; fp.setAttribute('d', fd);
+      back.style.clipPath = `path('${bd}')`; bp.setAttribute('d', bd);
+    };
+    if ('ResizeObserver' in window) { const ro = new ResizeObserver(shape); ro.observe(front); ro.observe(back); } else shape();
+    let open = false, hover = false;
+    const sync = () => root.classList.toggle('is-wide', open || hover);
+    const toggle = () => { open = !open; root.setAttribute('aria-expanded', String(open)); sync(); };
+    root.addEventListener('click', toggle);
+    root.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+    root.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { hover = true; sync(); } });
+    root.addEventListener('pointerleave', () => { hover = false; sync(); });
+    if (reduced || !('IntersectionObserver' in window)) { root.classList.add('is-shown'); return; }
+    root.classList.add('is-pre');
+    new IntersectionObserver((entries, io) => { if (entries.some(e => e.isIntersecting)) { root.classList.add('is-shown'); io.disconnect(); } }, { threshold: 0.3 }).observe(root);
+  });
+})();
+</script>
+<script data-8b-part="motion-queue">
+(() => {
+  'use strict';
+  const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+  const parsed = document.readyState === 'loading' ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true })) : Promise.resolve();
+  const ready = () => Promise.all([fonts, parsed]).then(() => firsts);
+  const nextTask = () => window.scheduler?.yield?.() ?? new Promise(resolve => setTimeout(resolve));
+  const refresh = () => {
+    if (typeof window.refreshScroll === 'function') return window.refreshScroll();
+    window.ScrollTrigger?.sort(); window.ScrollTrigger?.refresh();
+  };
+  const run = (setup, name) => {
+    for (const trigger of window.ScrollTrigger?.getAll() || []) if (!trigger.end && window.ScrollTrigger.getAll().includes(trigger)) trigger.refresh(0, 1);
+    const context = window.gsap.context(() => {});
+    const log = new MutationObserver(() => {});
+    log.observe(document.documentElement, { attributes: true, attributeOldValue: true, subtree: true });
+    let failure = null, records;
+    try { context.add(() => { try { setup(); } catch (error) { failure = error; } }); }
+    finally { records = log.takeRecords(); log.disconnect(); }
+    if (!failure) return true;
+    try { context.revert(); } catch (error) { console.error(name, 'revert failed', error); }
+    for (const { target, attributeName, oldValue } of records.reverse()) {
+      const now = target.getAttribute(attributeName);
+      if (oldValue == null) { if (now != null) target.removeAttribute(attributeName); }
+      else if (now !== oldValue) target.setAttribute(attributeName, oldValue);
+    }
+    console.error(name, failure);
+    return false;
+  };
+  let firsts = Promise.resolve(), tail = null, pending = 0, lazy = null, building = 0;
+  window.queueMotion = (setup, { first = false, near, id } = {}) => {
+    if (!window.gsap || typeof setup !== 'function') return;
+    const name = id || document.currentScript?.getAttribute('data-8b-part') || 'motion';
+    if (near instanceof Element && window.IntersectionObserver) {
+      const watch = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        watch.disconnect();
+        building++;
+        lazy = (lazy || ready()).then(nextTask).then(() => run(setup, name)).finally(() => { if (!--building) refresh(); });
+      }, { rootMargin: '100% 0px' });
+      watch.observe(near);
+      return;
+    }
+    if (first) firsts = firsts.then(() => fonts).then(() => { if (!run(setup, name)) refresh(); });
+    else {
+      pending++;
+      tail = (tail || ready()).then(nextTask).then(() => run(setup, name))
+        .finally(() => { if (!--pending) refresh(); });
+    }
+    window.motionReady = Promise.all([firsts, tail]);
+  };
+  window.adjacent = (a, b) => {
+    const order = [...document.querySelectorAll('[data-8b-section]')].filter(section => section.getAttribute('data-8b-section') !== 'navigation').map(section => section.id);
+    return order.indexOf(a) >= 0 && order[order.indexOf(a) + 1] === b;
+  };
+})();
+</script>
+<script data-8b-part="page-init">
+gsap.registerPlugin(ScrollTrigger, SplitText);
+function refreshScroll() {
+  window.measureNav?.();
+  ScrollTrigger.sort();
+  ScrollTrigger.refresh();
+}
+gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+  const bar = document.querySelector('#nav .nav__bar');
+  const lenis = window.lenis = new Lenis({ lerp: 0.12, anchors: { offset: -(bar ? Math.ceil(bar.getBoundingClientRect().bottom) : 0) } });
+  const tick = time => lenis.raf(time * 1000);
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(tick);
+  gsap.ticker.lagSmoothing(0);
+  return () => { gsap.ticker.remove(tick); gsap.ticker.lagSmoothing(500, 33); lenis.destroy(); window.lenis = null; };
+});
+</script>
+<script data-8b-part="motion">
+function restRadius(element) {
+  return parseFloat((getComputedStyle(element).clipPath.match(/round\s+([\d.]+)px/) || [])[1]) || 0;
+}
+function transcribe(element, wordsClass) {
+  const split = SplitText.create(element, { type: 'words', wordsClass });
+  return gsap.fromTo(split.words, { '--bar': 1 }, { '--bar': 0, ease: 'none', stagger: 0.16, duration: 0.5 });
+}
+const captionPlayed = new WeakSet();
+const effects = {
+  captionIn(element, vars = {}) {
+    const split = SplitText.create(element, { type: 'lines', mask: 'lines' });
+    return gsap.timeline({ ...vars, onComplete: () => split.revert() })
+      .from(split.lines, { yPercent: 108, duration: 1, ease: 'expo.out', stagger: 0.09 });
+  },
+  readAlong(element, vars = {}) {
+    const split = SplitText.create(element, { type: 'words' });
+    const ink = getComputedStyle(element).color;
+    const faint = ink.replace(/^rgb\((.+)\)$/, 'rgba($1, 0.22)');
+    return gsap.fromTo(split.words, { color: faint }, { color: ink, ease: 'none', stagger: 0.12, duration: 0.6, ...vars });
+  },
+  bandRise(sheet, vars = {}) {
+    const radius = restRadius(sheet);
+    const side = innerWidth < 768 ? 2.5 : 4;
+    const big = Math.round(radius * 2.6);
+    return gsap.fromTo(sheet,
+      { clipPath: `inset(0% ${side}% 0% ${side}% round ${big}px ${big}px 0px 0px)` },
+      { clipPath: `inset(0% 0% 0% 0% round ${radius}px ${radius}px 0px 0px)`, ease: 'none', ...vars });
+  }
+};
+document.querySelectorAll('[data-8b-section]').forEach(section => {
+  const first = () => section.getBoundingClientRect().top < innerHeight;
+  const timing = id => (first() ? { first: true, id } : { near: section, id });
+  const headings = section.querySelectorAll('[data-8b-motion~="captionIn"]');
+  if (headings.length) {
+    const id = `effect:captionIn:${section.id}`;
+    queueMotion(() => gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, () => {
+      headings.forEach((heading, index) => {
+        if (captionPlayed.has(heading)) return;
+        const timeline = effects.captionIn(heading, { paused: true });
+        ScrollTrigger.create({ id: `${id}:${index}`, trigger: heading, start: 'top 88%', once: true, onEnter: () => { captionPlayed.add(heading); timeline.play(); } });
+      });
+    }), timing(id));
+  }
+  const reads = section.querySelectorAll('[data-8b-motion~="readAlong"]');
+  if (reads.length) {
+    const id = `effect:readAlong:${section.id}`;
+    queueMotion(() => gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, () => {
+      reads.forEach((element, index) => ScrollTrigger.create({ id: `${id}:${index}`, trigger: element, start: 'top 88%', end: 'bottom 60%', scrub: true, animation: effects.readAlong(element) }));
+    }), timing(id));
+  }
+  const bands = section.querySelectorAll('[data-8b-motion~="bandRise"]');
+  if (bands.length) {
+    const id = `effect:bandRise:${section.id}`;
+    queueMotion(() => gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, () => {
+      bands.forEach((sheet, index) => ScrollTrigger.create({ id: `${id}:${index}`, trigger: section, start: 'top bottom', end: 'top 25%', scrub: true, animation: effects.bandRise(sheet) }));
+    }), timing(id));
+  }
+});
+</script>
+<script data-8b-part="scene:tune">
+queueMotion(() => {
+  const root = document.getElementById('tune');
+  const stage = root.querySelector('.tune__stage');
+  const lines = [...root.querySelectorAll('.tune__line')];
+  const sizeFill = root.querySelector('[data-ctl="size"] .tune__fill');
+  const sizeThumb = root.querySelector('[data-ctl="size"] .tune__thumb');
+  const weightFill = root.querySelector('[data-ctl="weight"] .tune__fill');
+  const weightThumb = root.querySelector('[data-ctl="weight"] .tune__thumb');
+  const pill = root.querySelector('[data-ctl="contrast"] .tune__pill');
+  const tokens = getComputedStyle(document.documentElement);
+  const paper = tokens.getPropertyValue('--color-2').trim();
+  const ink = tokens.getPropertyValue('--color-1').trim();
+  const offset = (element, stop) => {
+    let x = 0, y = 0;
+    for (let node = element; node && node !== stop; node = node.offsetParent) { x += node.offsetLeft; y += node.offsetTop; }
+    return { x, y };
+  };
+  gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, () => {
+    if (adjacent('calls', 'tune')) {
+      const calls = document.getElementById('calls');
+      const aside = calls.querySelector('.calls__aside');
+      const sticky = calls.querySelector('.calls__sticky');
+      const screen = calls.querySelector('.phone__screen');
+      let geometry;
+      const measure = () => {
+        const startScroll = offset(root).y - innerHeight;
+        const asideAt = offset(aside);
+        const style = getComputedStyle(sticky);
+        const released = asideAt.y + aside.offsetHeight - sticky.offsetHeight - startScroll;
+        const fromBottom = style.top === 'auto' && style.bottom !== 'auto';
+        const stickyY = fromBottom
+          ? Math.min(released, innerHeight - (parseFloat(style.bottom) || 0) - sticky.offsetHeight)
+          : Math.min(Math.max(asideAt.y - startScroll, parseFloat(style.top) || 0), released);
+        const inner = offset(screen, sticky);
+        const screenX = asideAt.x + inner.x + screen.offsetWidth / 2;
+        const screenY = stickyY + inner.y + screen.offsetHeight / 2;
+        const stageAt = offset(stage);
+        geometry = {
+          x: screenX - (stageAt.x + stage.offsetWidth / 2),
+          y: screenY - (stageAt.y - startScroll + stage.offsetHeight / 2),
+          scale: innerWidth < 768 ? 0.12 : Math.max(0.16, screen.offsetWidth / stage.offsetWidth)
+        };
+        return geometry.x;
+      };
+      gsap.timeline({ scrollTrigger: { id: 'tune:entry', trigger: root, start: 'top bottom', end: 'top 30%', scrub: true, invalidateOnRefresh: true } })
+        .fromTo(stage, { scale: 0 }, { scale: () => (measure(), geometry.scale), ease: 'none', duration: 0.02, immediateRender: false }, 0)
+        .fromTo(stage, { x: measure, y: () => geometry.y, scale: () => geometry.scale }, { x: 0, y: 0, scale: 1, ease: 'power1.inOut', duration: 0.98, immediateRender: false }, 0.02)
+        .fromTo(stage, { autoAlpha: 0 }, { autoAlpha: 1, ease: 'none', duration: 0.1, immediateRender: false }, 0);
+    }
+    const track = element => element.parentElement.offsetWidth;
+    const mods = [...root.querySelectorAll('.tune__mod')];
+    const toggles = [...root.querySelectorAll('.tune__toggle')];
+    const tagline = root.querySelector('.tune__tagline');
+    const countEl = root.querySelector('.tune__count b');
+    const cyan = tokens.getPropertyValue('--color-4').trim();
+    const step = 0.3, count = { n: 0 };
+    countEl.textContent = '0';
+    const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { id: 'tune', trigger: root, start: 'top 30%', end: 'top -22%', scrub: true, invalidateOnRefresh: true } });
+    mods.forEach((mod, i) => {
+      const at = i * step;
+      tl.fromTo(mod, { backgroundColor: 'rgba(244,250,252,0.07)', color: 'rgba(244,250,252,0.4)' }, { backgroundColor: cyan, color: ink, duration: 0.25 }, at)
+        .fromTo(toggles[i], { backgroundColor: 'rgba(12,30,39,0.18)' }, { backgroundColor: cyan, duration: 0.25 }, at)
+        .fromTo(toggles[i].querySelector('i'), { x: 0 }, { x: '1.25rem', duration: 0.25 }, at);
+    });
+    tl.fromTo(count, { n: 0 }, { n: mods.length, duration: mods.length * step - 0.05, onUpdate: () => { countEl.textContent = String(Math.round(count.n)); } }, 0)
+      .fromTo(tagline, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.4 }, mods.length * step);
+
+  });
+}, { near: document.getElementById('tune'), id: 'tune' });
+</script>
+<script data-8b-part="scene:setup">
+queueMotion(() => {
+  const root = document.getElementById('setup');
+  const steps = root.querySelector('.setup__steps');
+  const cards = [...steps.children];
+  gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, () => {
+    root.classList.add('is-stacked');
+    const gap = () => parseFloat(getComputedStyle(steps).rowGap) || 0;
+    const natural = index => cards.slice(0, index).reduce((sum, card) => sum + card.offsetHeight + gap(), 0);
+    const stuck = index => parseFloat(getComputedStyle(cards[index]).top) || 0;
+    cards.slice(0, -1).forEach((card, index) => {
+      gsap.fromTo(card, { scale: 1, filter: 'brightness(1)' }, { scale: 0.92, filter: 'brightness(0.68)', ease: 'none', scrollTrigger: { id: `setup:${index}`, trigger: steps, start: () => `top+=${natural(index + 1)} bottom`, end: () => `top+=${natural(index + 1)} ${stuck(index + 1)}px`, scrub: true, invalidateOnRefresh: true } });
+    });
+    return () => root.classList.remove('is-stacked');
+  });
+}, { id: 'setup' });
+</script>
+<script data-8b-part="scene:start">
+queueMotion(() => {
+  const root = document.getElementById('start');
+  const frame = root.querySelector('.start__window');
+  const image = frame.querySelector('.plan');
+  const heading = root.querySelector('.start__copy h2');
+  gsap.matchMedia().add({ wide: '(min-width: 48rem) and (prefers-reduced-motion: no-preference)', narrow: '(max-width: 47.99rem) and (prefers-reduced-motion: no-preference)' }, context => {
+    const { wide } = context.conditions;
+    const radius = restRadius(frame);
+    const sideX = wide ? 31 : 12;
+    const sideY = wide ? 15 : 22;
+    gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { id: 'start', trigger: frame, start: 'top 92%', end: 'top 10%', scrub: true } })
+      .fromTo(frame, { clipPath: `inset(${sideY}% ${sideX}% ${sideY}% ${sideX}% round ${radius * 3}px)` }, { clipPath: `inset(0% 0% 0% 0% round ${radius}px)` }, 0)
+      .fromTo(image, { scale: 1.32 }, { scale: 1 }, 0);
+  });
+}, { near: document.getElementById('start'), id: 'start' });
+</script>
+<script data-autix="v2">
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const formato = matchMedia('(max-width: 63.99rem)').matches ? 'movil' : 'pc';
+  const video = document.getElementById('portada-video');
+  const pausa = document.getElementById('portada-pausa');
+  const pasos = document.getElementById('portada-pasos');
+  video.poster = `portada/portada-${formato}.jpg`;
+  video.src = `portada/portada-${formato}.mp4`;
+  let visible = false, detenido = reduced;
+  const etiqueta = () => { pausa.textContent = video.paused ? 'Reproducir' : 'Pausar'; };
+  const sincronizar = () => { if (visible && !detenido) video.play().catch(etiqueta); else video.pause(); };
+  video.addEventListener('play', etiqueta);
+  video.addEventListener('pause', etiqueta);
+  pausa.addEventListener('click', () => { detenido = !video.paused; if (detenido) video.pause(); else video.play().catch(etiqueta); });
+  etiqueta();
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; sincronizar(); }, { threshold: 0.25 }).observe(video);
+
+  fetch('portada/montaje.json').then(r => r.json()).then(data => {
+    const marcas = data[formato];
+    const botones = marcas.map(m => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = m.texto;
+      b.addEventListener('click', () => { video.preload = 'auto'; video.currentTime = m.t + 0.05; detenido = false; video.play().catch(etiqueta); });
+      pasos.appendChild(document.createElement('li')).appendChild(b);
+      return b;
+    });
+    const marcar = () => {
+      let i = 0;
+      marcas.forEach((m, k) => { if (video.currentTime >= m.t) i = k; });
+      botones.forEach((b, k) => k === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'));
+    };
+    video.addEventListener('timeupdate', marcar);
+    marcar();
+  }).catch(() => pasos.remove());
+
+  const capas = document.getElementById('capas');
+  const amplia = matchMedia('(min-width: 64rem) and (min-height: 40rem)');
+  if (reduced) return;
+  capas.classList.add('is-scroll');
+  let pendiente = false;
+  const medir = () => {
+    pendiente = false;
+    if (!amplia.matches) return;
+    const r = capas.getBoundingClientRect();
+    const p = Math.min(0.999, Math.max(0, -r.top / (r.height - innerHeight)));
+    capas.dataset.activa = Math.floor(p * 3);
+  };
+  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(medir); } }, { passive: true });
+  medir();
+})();
+</script>
+</body>
+</html>
